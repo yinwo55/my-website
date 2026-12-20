@@ -1,0 +1,36 @@
+# Portfolio assets and evidence
+
+The review branch uses existing portfolio resources and original synthetic illustrations. It does not distribute new client reports, proprietary source code, company records or internal KPIs.
+
+| Review asset | Existing repository source | Status |
+|---|---|---|
+| portrait.jpg | 인우사진2-1.jpeg / 이미지/인우사진2.jpg (existing portrait) | Reused existing personal portfolio imagery |
+| sics.png | 로고/성중연.png | Existing SICS mark |
+| keci.png | 로고/한경원.png | Existing KECI mark |
+| iu.png | 로고/Indiana_Hoosiers_logo.svg.png | Existing IU mark; check approved university version before release |
+| chip.webp | 이미지/AI semiconductor.png | Optimized existing portfolio visual |
+| data.webp | 이미지/Data Securitization.png | Optimized existing portfolio visual |
+| network.webp | publications/iceberg_figures/image11.png | Optimized existing research figure |
+| eda.webp | publications/fig3_terror.png | Optimized existing research figure |
+| Fonts | Inter and Merriweather | Bundled OFL notices |
+| Project covers and fictional analytics | HTML/CSS and assets/v5/data/demo-data.js | Independently constructed, no employer data |
+
+## Official brand references for future assets
+
+- SERVEONE corporate identity: https://www.serveone.co.kr/en/pr-center/ci — official marks and guidelines. Use only after confirming permission for personal-portfolio display. Plain institution name for now.
+- Sungkyunkwan University signature and downloads: https://skku.edu/eng/symbol_04.do — retain original proportions and colors. Plain institution name for now.
+- Indiana University logo guidance: https://brand.iu.edu/iu-brand/visual-identity/logo-marks/index.html — confirm the approved mark.
+- Renmin University: https://www.ruc.edu.cn/ — obtain the approved mark before replacing the plain text label.
+
+No logo here indicates institutional endorsement. Verify rights before release; do not download unverified logos or reuse confidential report figures. Existing research archive pages and PDFs remain intact.
+
+## Evidence checklist for future case improvements
+
+- Business service recovery: publish the problem, role, analytical approach, and deliverables. If approved, add a non-identifying baseline, measurement period, denominator, outcome, and attribution for a public KPI.
+- Delivery intelligence: retain the fictional example. Only describe general workflow, not the company's actual data schemas or implementation.
+- Document reconciliation: use independent synthetic references, match outcomes, and human review. No actual delivery documents, emails, or proprietary code.
+- Corporate intelligence: public archive records 24 reports over 12 months; count unique engagement once. Keep report contents confidential.
+- Policy roadmap: public archive records a five-month project; describe contribution and report delivery, not ownership of the entire project.
+- Research: use public publication links and cite original paper or published report.
+
+Project catalog is a review snapshot of the current HTML, not a runtime dependency. When editing a case, synchronize the catalog. Data fixtures are in assets/v5/data/demo-data.js; every field and record is fictional.

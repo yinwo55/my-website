@@ -1,0 +1,92 @@
+[
+  {
+    "id": "service",
+    "category": "business",
+    "title": "Operational service recovery",
+    "period": "2026 · SERVEONE America",
+    "problem": "Diagnosed service bottlenecks and structured data-driven recovery communication.",
+    "outcome": "Supported service recovery priorities and customer-facing performance reporting.",
+    "demo": false
+  },
+  {
+    "id": "delivery",
+    "category": "business",
+    "title": "Delivery intelligence & operational analytics",
+    "period": "2026 · SERVEONE America",
+    "problem": "Combined order records and exceptions to support delivery-risk prioritization.",
+    "outcome": "Developed analytical workflows that improve visibility and exception prioritization.",
+    "demo": true
+  },
+  {
+    "id": "matching",
+    "category": "business",
+    "title": "Document reconciliation & automation",
+    "period": "2026 · SERVEONE America",
+    "problem": "Built document matching workflows with human review.",
+    "outcome": "Automated structured reconciliation and surfaced uncertain matches for review.",
+    "demo": true
+  },
+  {
+    "id": "eda",
+    "category": "research",
+    "title": "Empirical modeling & event data",
+    "period": "2026 · Quantitative research",
+    "problem": "Applied statistical exploration and visualization to complex event data.",
+    "outcome": "Produced an analysis report with statistical methods and visualizations.",
+    "demo": false
+  },
+  {
+    "id": "iceberg",
+    "category": "research",
+    "title": "Revealing the Iceberg",
+    "period": "2025 · Doctoral research",
+    "problem": "Investigated complex information environments through computational text analysis.",
+    "outcome": "Produced a working paper analyzing China’s information operations.",
+    "demo": false
+  },
+  {
+    "id": "technology",
+    "category": "research",
+    "title": "AI, semiconductor & technology competition",
+    "period": "2025 & 2023 · Policy research",
+    "problem": "Analyzed strategic implications of AI discourse and semiconductor competition.",
+    "outcome": "Published policy analyses on emerging technology and strategic risk.",
+    "demo": false
+  },
+  {
+    "id": "mofa",
+    "category": "research",
+    "title": "Korea–China future relations action plan",
+    "period": "2022 · Sungkyun Institute for China Studies",
+    "problem": "Translated bilateral policy recommendations into implementable strategic roadmaps.",
+    "outcome": "Contributed to a five-month Ministry of Foreign Affairs policy research project and final report.",
+    "demo": false
+  },
+  {
+    "id": "corporate",
+    "category": "business",
+    "title": "China current affairs intelligence",
+    "period": "2021–2022 · Sungkyun Institute for China Studies",
+    "problem": "Monitored political, regulatory, economic and social developments for a corporate intelligence partnership.",
+    "outcome": "24 intelligence reports over 12 months, as documented in the original portfolio.",
+    "demo": false
+  },
+  {
+    "id": "data",
+    "category": "research",
+    "title": "Data as a strategic resource",
+    "period": "2021 · Sungkyun Institute for China Studies",
+    "problem": "Analyzed the relationship between data governance and U.S.–China strategic competition.",
+    "outcome": "Published peer-reviewed research in Korea & World Politics.",
+    "demo": false
+  },
+  {
+    "id": "commissioned",
+    "category": "research",
+    "title": "Commissioned research portfolio",
+    "period": "2019–2023 · Research institutes",
+    "problem": "Coordinated policy research, institutional dialogues and project deliverables.",
+    "outcome": "30 documented commissioned projects across research roles; SICS formed the core of this experience.",
+    "demo": false
+  }
+]
