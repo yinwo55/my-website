@@ -119,10 +119,18 @@
   {
     "id": "commissioned",
     "category": "research",
-    "title": "Commissioned research portfolio",
+    "title": "Commissioned Research & Strategic Advisory",
     "period": "2019–2023 · Research institutes",
-    "problem": "Coordinated policy research, institutional dialogues and project deliverables.",
-    "outcome": "30 documented commissioned projects across research roles; SICS formed the core of this experience.",
-    "demo": false
+    "problem": "Produced decision-oriented analysis and managed research programs across corporate intelligence, government policy and international institutional partnerships.",
+    "outcome": "Delivered corporate intelligence, policy roadmaps, comparative data frameworks and cross-border research programs for public and private institutions.",
+    "demo": false,
+    "archiveEntries": 30,
+    "annualEntries": {
+      "2019": 1,
+      "2020": 6,
+      "2021": 10,
+      "2022": 10,
+      "2023": 3
+    }
   }
 ]
