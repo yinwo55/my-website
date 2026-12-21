@@ -897,4 +897,8 @@ function toggleAbstract(id, btn) {
   }, { passive: true });
 })();
 </script>
+<script>
+// Open only explicitly listed public archive summaries requested from the portfolio index.
+(function(){const q=new URLSearchParams(location.search);const report=q.get('report');const allowed=["modal-llm-discourse","modal-ai-semiconductors","modal-china-buzzwords","modal-korea-china-youth","modal-taiwan-strait","modal-guochao","modal-hongkong-market"];if(allowed.includes(report)){const modal=document.getElementById(report);if(modal)modal.classList.remove('hidden');}const abstract=q.get('abstract');if(['abstract-wp3','abstract-wp1'].includes(abstract)){const node=document.getElementById(abstract);if(node){const button=document.querySelector('button[onclick*="'+abstract+'"]');if(button&&node.classList.contains('hidden'))toggleAbstract(abstract,button);requestAnimationFrame(()=>node.scrollIntoView({block:'center'}));}}})();
+</script>
 </body></html>
