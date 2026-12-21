@@ -31,8 +31,8 @@
     "category": "business",
     "title": "Data-Driven Business Performance & Stakeholder Engagement",
     "period": "2026 · SERVEONE America",
-    "problem": "Operational concerns needed a measurable basis for communicating progress and aligning improvement priorities.",
-    "outcome": "Developed stakeholder-facing performance reports and structured follow-up initiatives based on operational evidence.",
+    "problem": "Customers needed clear evidence of progress on delayed quotation requests, long-standing orders and slow order processing.",
+    "outcome": "Produced client-facing performance reports measuring outstanding requests, backlog clearance and order processing speed, translating findings into improvement priorities.",
     "demo": false,
     "workstreams": [
       "Client performance reporting",
@@ -76,8 +76,8 @@
     "category": "research",
     "title": "Revealing the Iceberg",
     "period": "2025 · Doctoral research",
-    "problem": "Investigated complex information environments through computational text analysis.",
-    "outcome": "Produced a working paper analyzing China’s information operations.",
+    "problem": "Analyzed social media content to understand the strategic goals, messaging patterns and target audiences of China's information operations.",
+    "outcome": "Produced a working paper examining how online messaging relates to broader geopolitical objectives.",
     "demo": false
   },
   {

@@ -32,53 +32,16 @@
             font-family: 'Public Sans', sans-serif;
         }
     </style>
+<link rel="stylesheet" href="../assets/v5/archive.css">
 </head>
-<body class="bg-white text-slate-900 antialiased">
+<body class="bg-white text-slate-900 antialiased archive-body archive-projects">
 <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
 <!-- Navigation -->
-<header class="flex items-center justify-between whitespace-nowrap border-b border-solid px-6 py-4 lg:px-40 bg-white border-slate-200 sticky top-0 z-50">
-<div class="flex items-center gap-4 text-navy-custom dark:text-primary">
-<div class="size-8">
-<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_6_330)">
-<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
-</g>
-<defs>
-<clippath id="clip0_6_330"><rect fill="white" height="48" width="48"></rect></clippath>
-</defs>
-</svg>
-</div>
-<h2 class="text-navy-custom text-lg font-bold leading-tight tracking-[-0.015em]">Inwoo Lee</h2>
-</div>
-<div class="flex flex-1 justify-end gap-8">
-<nav class="hidden md:flex items-center gap-9"><a class="text-slate-600 text-sm font-medium hover:text-primary transition-colors" href="/">Home</a>
-<a class="text-slate-600 text-sm font-medium hover:text-primary transition-colors" href="/about">About</a>
-<a class="text-primary text-sm font-bold border-b-2 border-primary" href="#">Projects</a>
-<a class="text-slate-600 text-sm font-medium hover:text-primary transition-colors" href="/publications">Publications</a>
-<a class="text-slate-600 text-sm font-medium hover:text-primary transition-colors" href="../Inwoo_Lee_resume.pdf" download>Resume</a>
-<div class="relative contact-dropdown">
-<button onclick="this.nextElementSibling.classList.toggle('hidden')" class="text-slate-600 text-sm font-medium hover:text-primary transition-colors">Contact</button>
-<div class="contact-menu hidden absolute right-0 top-8 bg-white rounded-xl shadow-lg border border-slate-100 p-4 flex flex-col gap-3 min-w-[200px] z-50">
-<a href="mailto:yonwo55@gmail.com" class="flex items-center gap-2 text-sm text-slate-600 hover:text-primary transition-colors">
-<span class="material-symbols-outlined text-sm">mail</span>
-<span>Email</span>
-</a>
-<a href="https://www.linkedin.com/in/lee-in-woo-0b4584129/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-sm text-slate-600 hover:text-primary transition-colors">
-<span class="material-symbols-outlined text-sm">link</span>
-<span>LinkedIn</span>
-</a>
-</div>
-</div></nav>
-<button onclick="handleShare()" class="flex items-center justify-center rounded-lg h-10 bg-primary/10 text-primary px-4 gap-2 text-sm font-bold hover:bg-primary/20 transition-colors">
-<span class="material-symbols-outlined text-[20px]">share</span>
-<span class="hidden sm:inline">Share</span>
-</button>
-</div>
-</header>
-<main class="max-w-[1200px] mx-auto w-full px-4 md:px-10 lg:px-40 py-8">
+<header class="archive-header"><div class="archive-shell"><a class="archive-brand" href="../index.html#home">Inwoo Lee</a><nav class="archive-nav" aria-label="Main navigation"><a href="../index.html#home">Home</a><a href="../index.html#work" aria-current="page">Projects</a><a href="../index.html#publications">Publications</a><a href="../index.html#about">About</a><a href="../index.html#cv">CV</a><a class="archive-external" href="https://www.linkedin.com/in/inwoo-lee-0b4584129/" target="_blank" rel="noopener">LinkedIn ↗</a></nav></div></header>
+<main class="archive-main archive-main-projects"><a class="archive-back" href="../index.html#work">← Selected projects</a>
 <!-- Hero Section -->
 <div class="mb-10">
-<h1 class="text-4xl font-black tracking-tight mb-2">Projects</h1>
+<h1 class="archive-title">Project archive</h1>
 <p class="text-slate-500 text-lg max-w-2xl">
                 Thirty commissioned projects spanning Korea-China relations and public diplomacy, inter-Korean affairs and North Korean economic analysis, and U.S.-China strategic competition, delivered for ROK government ministries, international institutions, and private sector clients. Several programs recur across years, reflecting annual contract renewals with the same commissioning institutions.
             </p>
@@ -109,7 +72,7 @@
 </div>
 <!-- Year Tabs -->
 <div class="border-b border-slate-100 mb-8 overflow-x-auto">
-<div class="flex gap-10 min-w-max">
+<div class="flex gap-10 min-w-max"><a class="year-tab pb-4 border-b-2 border-primary text-slate-900 font-bold text-sm tracking-wide cursor-pointer" data-year="all" tabindex="0" role="button">All years</a>
 <a class="year-tab pb-4 border-b-2 border-primary text-slate-900 font-bold text-sm tracking-wide cursor-pointer" data-year="2023">2023</a>
 <a class="year-tab pb-4 border-b-2 border-transparent text-slate-500 hover:text-slate-700 font-bold text-sm tracking-wide transition-colors cursor-pointer" data-year="2022">2022</a>
 <a class="year-tab pb-4 border-b-2 border-transparent text-slate-500 hover:text-slate-700 font-bold text-sm tracking-wide transition-colors cursor-pointer" data-year="2021">2021</a>
@@ -117,7 +80,7 @@
 <a class="year-tab pb-4 border-b-2 border-transparent text-slate-500 hover:text-slate-700 font-bold text-sm tracking-wide transition-colors cursor-pointer" data-year="2019">2019</a>
 </div>
 </div>
-<!-- Project Grid -->
+<div class="archive-search-line"><label>Search projects <input type="search" id="archive-search" placeholder="Project, topic or institution"></label><p id="archive-count" aria-live="polite"></p></div><!-- Project Grid -->
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
 <!-- Project 1 -->
 <div class="project-card group flex flex-col bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow" data-year="2019">
@@ -2260,40 +2223,7 @@ Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
 <!-- Footer Info -->
 </div>
 </main>
-<footer class="text-white py-12 px-6 md:px-20 border-t border-slate-800 bg-[#0f172a]">
-<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-8">
-<div class="max-w-md">
-<div class="flex items-center gap-2 mb-4">
-<span class="material-symbols-outlined text-primary">terminal</span>
-<span class="text-xl font-bold">Inwoo Lee</span>
-</div>
-<p class="text-slate-400 text-sm leading-relaxed">
-Research, policy analysis, and strategic advisory work at the intersection of technology and global security.
-</p>
-</div>
-<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
-<div>
-<h4 class="text-primary font-bold text-sm mb-4 uppercase tracking-wider">Contact</h4>
-<ul class="text-slate-400 text-sm flex flex-col gap-2">
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">mail</span> <a href="mailto:yonwo55@gmail.com" class="hover:text-white transition-colors">yonwo55@gmail.com</a></li>
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">link</span> <a href="https://www.linkedin.com/in/lee-in-woo-0b4584129/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">LinkedIn</a></li>
-</ul>
-</div>
-<div>
-<h4 class="text-primary font-bold text-sm mb-4 uppercase tracking-wider">Navigation</h4>
-<ul class="text-slate-400 text-sm flex flex-col gap-2">
-<li><a href="/about" class="hover:text-white transition-colors">About</a></li>
-<li><a href="/projects" class="hover:text-white transition-colors">Projects</a></li>
-<li><a href="/publications" class="hover:text-white transition-colors">Publications</a></li>
-<li><a href="../Inwoo_Lee_resume.pdf" download class="hover:text-white transition-colors">Resume</a></li>
-</ul>
-</div>
-</div>
-</div>
-<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-800 text-center md:text-left text-xs text-slate-500">
-© 2026 Inwoo Lee Research Portfolio. All rights reserved. Built with analytical precision.
-</div>
-</footer>
+<footer class="archive-footer"><div class="archive-shell"><div><strong>Inwoo Lee</strong><p>Strategic Intelligence &amp; Applied Analytics</p></div><div><a href="mailto:yonwo55@gmail.com">Email</a><a href="https://www.linkedin.com/in/inwoo-lee-0b4584129/">LinkedIn ↗</a></div></div></footer>
 </div>
 <div id="share-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-xl opacity-0 transition-opacity duration-300 pointer-events-none z-[9999]">
   Link copied!
@@ -2314,100 +2244,18 @@ const tabs = document.querySelectorAll('.year-tab');
 const cards = document.querySelectorAll('.project-card');
 const filterBtns = document.querySelectorAll('.filter-btn');
 
-let activeYear = '2023';
-let activeFilter = 'all';
-
-function getCardTags(card) {
-  const tagSpans = card.querySelectorAll('.p-6 span[class*="text-[10px]"]');
-  return Array.from(tagSpans).map(span => {
-    const text = Array.from(span.childNodes)
-      .filter(n => n.nodeType === Node.TEXT_NODE)
-      .map(n => n.textContent.trim())
-      .join('');
-    return text || span.textContent.trim();
-  }).filter(t => t);
-}
-
-function applyFilters() {
-  cards.forEach(card => {
-    const tags = getCardTags(card);
-    if (activeFilter !== 'all') {
-      card.style.display = tags.includes(activeFilter) ? '' : 'none';
-    } else {
-      card.style.display = card.dataset.year === activeYear ? '' : 'none';
-    }
-  });
-}
-
-function setActiveTab(year) {
-  activeYear = year;
-  // 연도 탭 클릭 시 태그 필터 초기화
-  activeFilter = 'all';
-  tabs.forEach(tab => {
-    const isActive = tab.dataset.year === year;
-    tab.classList.toggle('border-primary', isActive);
-    tab.classList.toggle('text-slate-900', isActive);
-    tab.classList.toggle('font-bold', isActive);
-    tab.classList.toggle('border-transparent', !isActive);
-    tab.classList.toggle('text-slate-500', !isActive);
-  });
-  setActiveFilterStyle('all');
-  applyFilters();
-}
-
-function setActiveFilterStyle(filter) {
-  filterBtns.forEach(btn => {
-    const isActive = btn.dataset.filter === filter;
-    btn.classList.toggle('bg-primary', isActive);
-    btn.classList.toggle('text-white', isActive);
-    btn.classList.toggle('font-bold', isActive);
-    btn.classList.toggle('shadow-sm', isActive);
-    btn.classList.toggle('bg-white', !isActive);
-    btn.classList.toggle('border', !isActive);
-    btn.classList.toggle('border-slate-200', !isActive);
-    btn.classList.toggle('text-slate-600', !isActive);
-    btn.classList.toggle('font-medium', !isActive);
-  });
-}
-
-function setActiveFilter(filter) {
-  activeFilter = filter;
-  // 태그 필터 클릭 시 연도 탭 비활성화
-  if (filter !== 'all') {
-    tabs.forEach(tab => {
-      tab.classList.remove('border-primary', 'text-slate-900');
-      tab.classList.add('border-transparent', 'text-slate-500');
-    });
-  } else {
-    // All Disciplines 클릭 시 현재 연도 탭 복원
-    tabs.forEach(tab => {
-      const isActive = tab.dataset.year === activeYear;
-      tab.classList.toggle('border-primary', isActive);
-      tab.classList.toggle('text-slate-900', isActive);
-      tab.classList.toggle('border-transparent', !isActive);
-      tab.classList.toggle('text-slate-500', !isActive);
-    });
-  }
-  setActiveFilterStyle(filter);
-  applyFilters();
-}
-
-tabs.forEach(tab => {
-  tab.addEventListener('click', () => {
-    location.hash = tab.dataset.year;
-    setActiveTab(tab.dataset.year);
-  });
-});
-
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => setActiveFilter(btn.dataset.filter));
-});
-
-// 해시가 있으면 해당 연도, 없으면 2023
-const initialYear = location.hash.replace('#', '');
-const validYears = ['2019', '2020', '2021', '2022', '2023'];
-setActiveTab(validYears.includes(initialYear) ? initialYear : '2023');
-
+let activeYear='all',activeFilter='all';
+const search=document.getElementById('archive-search');
+const count=document.getElementById('archive-count');
+const sorted=[...cards].sort((a,b)=>Number(b.dataset.year)-Number(a.dataset.year));
+if(sorted.length){const parent=sorted[0].parentElement;sorted.forEach(card=>parent.append(card));}
+function getCardTags(card){return [...card.querySelectorAll('.p-6 span[class*="text-[10px]"]')].map(span=>[...span.childNodes].filter(n=>n.nodeType===Node.TEXT_NODE).map(n=>n.textContent.trim()).join('')||span.textContent.trim()).filter(Boolean)}
+function applyFilters(){let n=0;const q=search.value.trim().toLowerCase();for(const card of sorted){const tags=getCardTags(card);const show=(activeYear==='all'||card.dataset.year===activeYear)&&(activeFilter==='all'||tags.includes(activeFilter))&&(!q||card.textContent.toLowerCase().includes(q));card.style.display=show?'':'none';if(show)n++}count.textContent=n+' '+(n===1?'project':'projects');}
+function setStyles(){tabs.forEach(t=>{const ok=t.dataset.year===activeYear;t.classList.toggle('border-primary',ok);t.classList.toggle('border-transparent',!ok);t.setAttribute('aria-pressed',String(ok));t.setAttribute('tabindex','0');t.setAttribute('role','button');});filterBtns.forEach(b=>{const ok=b.dataset.filter===activeFilter;b.classList.toggle('bg-primary',ok);b.classList.toggle('text-white',ok);b.classList.toggle('bg-white',!ok);b.classList.toggle('text-slate-600',!ok);b.setAttribute('aria-pressed',String(ok));});}
+function setYear(y){activeYear=y;setStyles();applyFilters()}
+tabs.forEach(t=>{t.addEventListener('click',()=>{location.hash=t.dataset.year;setYear(t.dataset.year)});t.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t.click()}})});
+filterBtns.forEach(b=>b.addEventListener('click',()=>{activeFilter=b.dataset.filter;setStyles();applyFilters()}));
+search.addEventListener('input',applyFilters); const validYears=['all','2019','2020','2021','2022','2023'];const initialYear=location.hash.slice(1);setYear(validYears.includes(initialYear)?initialYear:'all');window.addEventListener('hashchange',()=>{const y=location.hash.slice(1);if(validYears.includes(y))setYear(y)});
 // Tag-based image mapping
 const TAG_IMAGES = {
   'Public Diplomacy':              'https://lh3.googleusercontent.com/aida-public/AB6AXuBq4MQ-0PpIBK6f0B8pYTm6RvBr8KJVld4o5HXsoqPDEG9yRvTGyLmjbV-grcjn96cFsE1yyX255SzpwMm1UJxK-ftXm8Ht0XMW5-8Ot-tnxUO7HPkRbbxKPWI5TP4lYWYmK6Lw4O4TgXNBX-Vdk1Qi8iFJflqfbdf9fD3ZIydrRHfAdzkedV-mikp0EB76fAFAkE4F7DbgX3sfJW_iuRjEoue81REpTf-MryXxdP_caX7gfgVJ_lnQANtzlEPXesREiGC4Hz97d2Xj',
@@ -2445,7 +2293,7 @@ function applyTagImages() {
   });
 }
 
-applyTagImages();
+// Generic category images are retained in the source but omitted from the archive list.
 </script>
 <script>
 document.addEventListener('click', function(e) {
