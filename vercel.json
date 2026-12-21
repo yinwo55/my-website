@@ -3,7 +3,7 @@
   "trailingSlash": false,
   "git": {
     "deploymentEnabled": {
-      "portfolio-v5-review": false
+      "portfolio-v5-review": true
     }
   }
 }
