@@ -16,14 +16,14 @@
   {
     "id": "rfq",
     "category": "business",
-    "title": "RFQ Performance Analytics & Process Optimization",
+    "title": "Customer Request Analytics & Process Improvement",
     "period": "2026 · SERVEONE America",
-    "problem": "Aggregate backlog counts alone could not distinguish older requests, new demand or turnaround performance.",
-    "outcome": "Produced a structured RFQ analysis and reporting framework with SLA, cohort and handoff measures.",
+    "problem": "Growing quotation requests made it difficult to identify delays, prioritize outstanding work and measure how quickly customers were served.",
+    "outcome": "Developed a reporting framework to track outstanding requests, response times and processing delays, helping identify where improvement was needed.",
     "demo": false,
     "workstreams": [
-      "RFQ analytics & dashboard development",
-      "RFQ data quality improvement"
+      "Request processing analytics & dashboard development",
+      "Request data quality improvement"
     ]
   },
   {
@@ -101,10 +101,10 @@
   {
     "id": "corporate",
     "category": "business",
-    "title": "China current affairs intelligence",
+    "title": "Executive Business Insight Reports: China",
     "period": "2021–2022 · Sungkyun Institute for China Studies",
-    "problem": "Monitored political, regulatory, economic and social developments for a corporate intelligence partnership.",
-    "outcome": "24 intelligence reports over 12 months, as documented in the original portfolio.",
+    "problem": "Translated political, regulatory, economic and market developments in China into actionable business insights and strategic risk assessments.",
+    "outcome": "Produced 24 business intelligence reports over 12 months to support corporate strategic planning.",
     "demo": false
   },
   {
