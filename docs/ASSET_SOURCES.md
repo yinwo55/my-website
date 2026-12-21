@@ -9,6 +9,8 @@ The review branch uses existing portfolio resources and original synthetic illus
 | sics.png | 로고/성중연.png | Existing SICS mark |
 | keci.png | 로고/한경원.png | Existing KECI mark |
 | iu.png | 로고/Indiana_Hoosiers_logo.svg.png | Existing IU mark; check approved university version before release |
+| skku.png | https://skku.edu/_res/skku/img/sub/symbol2_img01.png | Official SKKU symbol; source image unchanged |
+| ruc.png | https://hr.ruc.edu.cn/pub/rsc/attachments/7ceed0e1e56f415aa64dd021ef52ae4f.pdf (cover) | Official RUC circular seal, extracted from cover without changing the mark; permissions to verify before production |
 | chip.webp | 이미지/AI semiconductor.png | Optimized existing portfolio visual |
 | data.webp | 이미지/Data Securitization.png | Optimized existing portfolio visual |
 | network.webp | publications/iceberg_figures/image11.png | Optimized existing research figure |
@@ -19,9 +21,9 @@ The review branch uses existing portfolio resources and original synthetic illus
 ## Official brand references for future assets
 
 - SERVEONE corporate identity: https://www.serveone.co.kr/en/pr-center/ci — official marks and guidelines. User-provided English mark is in the protected preview; confirm external-use permission before production.
-- Sungkyunkwan University signature and downloads: https://skku.edu/eng/symbol_04.do — retain original proportions and colors. Plain institution name for now.
+- Sungkyunkwan University signature and downloads: https://skku.edu/eng/symbol_04.do — retain original proportions and colors. Official symbol added to review.
 - Indiana University logo guidance: https://brand.iu.edu/iu-brand/visual-identity/logo-marks/index.html — confirm the approved mark.
-- Renmin University: https://www.ruc.edu.cn/ — obtain the approved mark before replacing the plain text label.
+- Renmin University: https://www.ruc.edu.cn/ — Official seal added from the university's research administration guide; confirm permission for public use.
 
 No logo here indicates institutional endorsement. Verify rights before release; do not download unverified logos or reuse confidential report figures. Existing research archive pages and PDFs remain intact.
 
