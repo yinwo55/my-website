@@ -5,7 +5,7 @@ The review branch uses existing portfolio resources and original synthetic illus
 | Review asset | Existing repository source | Status |
 |---|---|---|
 | portrait.jpg | 인우사진2-1.jpeg / 이미지/인우사진2.jpg (existing portrait) | Reused existing personal portfolio imagery |
-| serveone.jpg | 로고/serveone_en_logo.jpg | User-provided English logo; original AI preserved; verify external-use permission before production |
+| serveone-cropped.png | 로고/serveone_en_logo.jpg | User-provided English logo with excess blank canvas trimmed; original JPG and AI preserved; verify external-use permission before production |
 | sics.png | 로고/성중연.png | Existing SICS mark |
 | keci.png | 로고/한경원.png | Existing KECI mark |
 | iu.png | 로고/Indiana_Hoosiers_logo.svg.png | Existing IU mark; check approved university version before release |
