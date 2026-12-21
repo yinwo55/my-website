@@ -1,30 +1,66 @@
 [
   {
+    "id": "delivery",
+    "category": "business",
+    "title": "Operational Intelligence & Delivery Analytics Platform",
+    "period": "2026 · SERVEONE America",
+    "problem": "Fragmented order and delivery records made it difficult to detect risks and coordinate follow-up actions.",
+    "outcome": "Developed a decision-support platform with automated data workflows, exception prioritization and action tracking.",
+    "demo": true,
+    "workstreams": [
+      "ETA integrated operations dashboard",
+      "ERP data acquisition automation",
+      "Import / Local ETA data integration"
+    ]
+  },
+  {
+    "id": "rfq",
+    "category": "business",
+    "title": "RFQ Performance Analytics & Process Optimization",
+    "period": "2026 · SERVEONE America",
+    "problem": "Aggregate backlog counts alone could not distinguish older requests, new demand or turnaround performance.",
+    "outcome": "Produced a structured RFQ analysis and reporting framework with SLA, cohort and handoff measures.",
+    "demo": false,
+    "workstreams": [
+      "RFQ analytics & dashboard development",
+      "RFQ data quality improvement"
+    ]
+  },
+  {
     "id": "service",
     "category": "business",
     "title": "Data-Driven Business Performance & Stakeholder Engagement",
     "period": "2026 · SERVEONE America",
-    "problem": "Analyzed operational data to identify performance bottlenecks, guide improvement initiatives, and communicate progress to business stakeholders.",
-    "outcome": "Developed data-driven performance reports and structured improvement initiatives to support operational decisions and transparent client communication.",
-    "demo": false
-  },
-  {
-    "id": "delivery",
-    "category": "business",
-    "title": "Delivery intelligence & operational analytics",
-    "period": "2026 · SERVEONE America",
-    "problem": "Combined order records and exceptions to support delivery-risk prioritization.",
-    "outcome": "Developed analytical workflows that improve visibility and exception prioritization.",
-    "demo": true
+    "problem": "Operational concerns needed a measurable basis for communicating progress and aligning improvement priorities.",
+    "outcome": "Developed stakeholder-facing performance reports and structured follow-up initiatives based on operational evidence.",
+    "demo": false,
+    "workstreams": [
+      "Client performance reporting",
+      "Customer engagement & process improvement"
+    ]
   },
   {
     "id": "matching",
     "category": "business",
-    "title": "Document reconciliation & automation",
+    "title": "Intelligent Document Processing & Month-End Reconciliation",
     "period": "2026 · SERVEONE America",
-    "problem": "Built document matching workflows with human review.",
-    "outcome": "Automated structured reconciliation and surfaced uncertain matches for review.",
-    "demo": true
+    "problem": "Manually linking scanned delivery documents with transaction records created repetitive review and reconciliation work.",
+    "outcome": "Developed an OCR-assisted reconciliation workflow that identifies candidate matches and flags uncertain results for review.",
+    "demo": true,
+    "workstreams": [
+      "Month-end document reconciliation",
+      "Exception review"
+    ]
+  },
+  {
+    "id": "townhall",
+    "category": "business",
+    "title": "Corporate Town Hall Presentation & Recognition",
+    "period": "Dec 2026 · SERVEONE America",
+    "problem": "Communicating an individual perspective to a broader organizational audience through a structured presentation.",
+    "outcome": "Presented at the corporate Town Hall and received individual presentation recognition, as reported by the portfolio owner.",
+    "demo": false,
+    "workstreams": []
   },
   {
     "id": "eda",

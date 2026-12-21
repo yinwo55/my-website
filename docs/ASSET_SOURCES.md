@@ -37,3 +37,7 @@ No logo here indicates institutional endorsement. Verify rights before release; 
 - Research: use public publication links and cite original paper or published report.
 
 Project catalog is a review snapshot of the current HTML, not a runtime dependency. When editing a case, synchronize the catalog. Data fixtures are in assets/v5/data/demo-data.js; every field and record is fictional.
+
+## Evidence-led project revision
+
+Five SERVEONE case studies consolidate nine selected workstreams. All dashboard, RFQ chart, performance brief, document and Town Hall layouts are independent HTML/CSS illustrations; all operational metrics and reference numbers in the illustrations are invented. The delivery simulation uses the existing independent fictional fixture, with invented order stages and suggested actions. No company-code, raw-data, internal report, slide, system screenshot or business identifier is copied. Town Hall recognition is reported by the owner; verify award details and presentation permission before release. RFQ dashboard deployment, production adoption and quantified outcomes are not verified. Preserve all research and publication archives.
