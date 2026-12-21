@@ -5,6 +5,7 @@ The review branch uses existing portfolio resources and original synthetic illus
 | Review asset | Existing repository source | Status |
 |---|---|---|
 | portrait.jpg | 인우사진2-1.jpeg / 이미지/인우사진2.jpg (existing portrait) | Reused existing personal portfolio imagery |
+| serveone.jpg | 로고/serveone_en_logo.jpg | User-provided English logo; original AI preserved; verify external-use permission before production |
 | sics.png | 로고/성중연.png | Existing SICS mark |
 | keci.png | 로고/한경원.png | Existing KECI mark |
 | iu.png | 로고/Indiana_Hoosiers_logo.svg.png | Existing IU mark; check approved university version before release |
@@ -17,7 +18,7 @@ The review branch uses existing portfolio resources and original synthetic illus
 
 ## Official brand references for future assets
 
-- SERVEONE corporate identity: https://www.serveone.co.kr/en/pr-center/ci — official marks and guidelines. Use only after confirming permission for personal-portfolio display. Plain institution name for now.
+- SERVEONE corporate identity: https://www.serveone.co.kr/en/pr-center/ci — official marks and guidelines. User-provided English mark is in the protected preview; confirm external-use permission before production.
 - Sungkyunkwan University signature and downloads: https://skku.edu/eng/symbol_04.do — retain original proportions and colors. Plain institution name for now.
 - Indiana University logo guidance: https://brand.iu.edu/iu-brand/visual-identity/logo-marks/index.html — confirm the approved mark.
 - Renmin University: https://www.ruc.edu.cn/ — obtain the approved mark before replacing the plain text label.
@@ -26,7 +27,7 @@ No logo here indicates institutional endorsement. Verify rights before release; 
 
 ## Evidence checklist for future case improvements
 
-- Business service recovery: publish the problem, role, analytical approach, and deliverables. If approved, add a non-identifying baseline, measurement period, denominator, outcome, and attribution for a public KPI.
+- Data-driven business performance & stakeholder engagement: publish the problem, role, analytical approach, and deliverables. If approved, add a non-identifying baseline, measurement period, denominator, outcome, and attribution for a public KPI.
 - Delivery intelligence: retain the fictional example. Only describe general workflow, not the company's actual data schemas or implementation.
 - Document reconciliation: use independent synthetic references, match outcomes, and human review. No actual delivery documents, emails, or proprietary code.
 - Corporate intelligence: public archive records 24 reports over 12 months; count unique engagement once. Keep report contents confidential.
