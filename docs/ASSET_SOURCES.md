@@ -44,3 +44,8 @@ Five SERVEONE case studies consolidate nine selected workstreams. All dashboard,
 
 ## Report and archive revision
 The performance report illustration uses independently invented counts, periods, thresholds and rates, illustrating the general measurement approach without publishing any internal reports, source metrics, customer identities, actual dates or confidential data. The Iceberg visual is a conceptual explanation of the research question, not a reproduction of a measurement or result. Original research figures remain in the research publications. The archive uses a shared stylesheet and navigation while preserving original records and publication content.
+
+## Editorial research covers
+- assets/v5/iceberg-cover.webp: AI-generated conceptual iceberg photograph, not a research figure or a factual depiction of a specific iceberg.
+- assets/v5/empirical-cover.webp: AI-generated editorial photograph with anonymous, illustrative statistical marks; not actual study data, fitted model, or screenshot.
+- Both covers are independently created 1200 × 675 WebP assets. Original paper and research figures remain unchanged. These covers are presentation assets only.
