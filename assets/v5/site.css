@@ -154,3 +154,58 @@ a.project-link .v5-thumb{cursor:pointer}
   .pub-group-purpose{font-size:13px}
   .pub-record .pub-question,.pub-record .pub-contribution{margin-top:7px}
 }
+
+/* Project editorial system: open layouts, distinct imagery and documented proof. */
+#work .project-grid,.executive-grid{column-gap:clamp(24px,3.5vw,46px);row-gap:clamp(32px,4vw,56px)}
+#work .v5-project,.executive-card{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0 0 20px;border-bottom:1px solid var(--line);overflow:visible;min-width:0;transition:none}
+#work .v5-project:hover,.executive-card:hover{border-color:var(--accent);box-shadow:none}
+#work .project-link{padding:0;display:flex;flex-direction:column}
+#work .project-link>.v5-thumb,.executive-card .v5-thumb{margin:0;border-radius:3px;border:0;aspect-ratio:16/9;width:100%}
+#work .v5-project .meta-link{margin:16px 0 0;align-self:flex-start;font-weight:700}
+#work .project-type{margin-top:17px}
+#work .project-date{margin-top:3px}
+#work .v5-project h3,.executive-card-copy h3{font-size:clamp(19px,2.3vw,25px);line-height:1.25;letter-spacing:-.028em}
+.executive-card-copy{padding:16px 0 0}
+.executive-card-copy .card-action{margin-top:15px}
+#work .project-framework,.executive-card .project-framework{border-top:0;padding-top:0;margin-top:12px;gap:7px}
+#work .project-framework dd,.executive-card .project-framework dd{font-size:14px;line-height:1.5}
+.project-proof{display:flex;gap:24px;flex-wrap:wrap;align-items:baseline;border-block:1px solid var(--line);padding:11px 0;margin:12px 0 0}
+.project-proof>div{min-width:0;flex:1 1 108px;display:grid;gap:3px}
+.project-proof strong{font-size:clamp(22px,3vw,32px);font-weight:700;line-height:1.05;letter-spacing:-.045em;color:var(--ink)}
+.project-proof span{font-size:12px;font-weight:600;color:var(--muted);line-height:1.35}
+.project-editorial-photo{position:relative;overflow:hidden}
+.project-editorial-photo img{object-position:50% 56%}
+.photo-corporate img{object-position:50% 43%}
+.photo-townhall img{object-position:50% 55%}
+.image-disclosure{position:absolute;bottom:8px;right:9px;font-size:10px;line-height:1.2;color:white;background:#142b37df;padding:5px 7px;border-radius:2px;pointer-events:none;z-index:1}
+.detail>.project-editorial-photo{max-width:900px;aspect-ratio:2.15/1;border:0;border-radius:3px}
+.detail>.project-proof{max-width:900px;margin:14px 0 22px}
+.project-link .v5-thumb.visual img{filter:saturate(.82) brightness(.95)}
+.project-link:hover .v5-thumb.visual img{filter:saturate(.95) brightness(1)}
+/* Analytical previews show the actual method in a full-width illustrative workspace, not a slide inside a slide. */
+#work .evidence-thumb,.executive-card .evidence-thumb{background:#f0f5f4;padding:clamp(12px,2.2vw,25px);align-items:center;container-type:inline-size}
+#work .evidence-thumb .ev-board,.executive-card .evidence-thumb .ev-board{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;gap:clamp(5px,2cqw,13px);color:var(--ink)}
+#work .evidence-thumb .ev-kpis>div,.executive-card .evidence-thumb .ev-kpis>div{background:transparent;border:0;border-left:2px solid #8eacb2;border-radius:0;padding:3px 0 3px 9px}
+#work .ev-top,.executive-card .ev-top{border-color:#cad8d9}
+#work .ev-top strong,.executive-card .ev-top strong{font-size:clamp(13px,3.5cqw,19px)}
+#work .ev-note,.executive-card .ev-note{font-size:clamp(9px,2.4cqw,12px);border-color:#cad8d9;color:#445b64}
+#work .ev-table>div,.executive-card .ev-table>div{border-color:#d8e3e2}
+#work .ev-rfq{background:#e9f0f1}
+#work .ev-rfq .ev-columns{background:repeating-linear-gradient(to top,transparent 0,transparent calc(50% - 1px),#d0dfe0 50%)}
+#work .ev-brief{background:#eaf0ec}
+#work .ev-matching{background:#eaf0f3}
+#work .ev-matching .ev-paper{background:#fff;border-radius:2px;box-shadow:0 3px 10px #142b370c}
+#work .research-summary-thumb{background:#e9f0ee;border:0;padding:clamp(14px,3vw,28px)}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .project-link:hover .project-editorial-photo img:not(.motion-parallax){transform:scale(1.025)}
+  .project-link:hover .project-editorial-photo img.motion-parallax{transform:translate3d(0,var(--motion-photo-offset,0px),0) scale(1.075)}
+}
+@media(max-width:650px){
+  #work .project-grid,.executive-grid{row-gap:28px}
+  #work .v5-project,.executive-card{padding-bottom:16px}
+  #work .project-link>.evidence-thumb,.executive-card .evidence-thumb{aspect-ratio:4/3;padding:14px}
+  #work .project-link>.research-summary-thumb{aspect-ratio:16/10}
+  #work .project-framework dd,.executive-card .project-framework dd{font-size:13px}
+  .project-proof{gap:12px}
+  .detail>.project-editorial-photo{aspect-ratio:16/10}
+}

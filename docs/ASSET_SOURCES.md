@@ -49,3 +49,8 @@ The performance report illustration uses independently invented counts, periods,
 - assets/v5/iceberg-cover.webp: AI-generated conceptual iceberg photograph, not a research figure or a factual depiction of a specific iceberg.
 - assets/v5/empirical-cover.webp: AI-generated editorial photograph with anonymous, illustrative statistical marks; not actual study data, fitted model, or screenshot.
 - Both covers are independently created 1200 × 675 WebP assets. Original paper and research figures remain unchanged. These covers are presentation assets only.
+
+
+## Editorial project image revision
+- `mofa-editorial.webp`, `corporate-editorial.webp`, and `townhall-editorial.webp`: independently AI-generated conceptual imagery (diplomatic flags, Shanghai financial skyline, generic auditorium), not documentary photographs of an engagement or event. All three are 724 × 724 WebP; the website crops to the cover ratio and labels them illustrative. Documented metrics are presented separately from imagery. No confidential report content or original company materials are reproduced.
+- Business dashboard, request backlog, performance brief and document matching thumbnails retain independently constructed synthetic data with visible disclaimers. Existing case narratives, archives and original research remain intact.
