@@ -118,3 +118,39 @@ a.project-link .v5-thumb{cursor:pointer}
   #home>.executive-record .output-grid{padding:0}
   #home>.executive-record .output-grid a{padding-inline:0}
 }
+
+
+/* A consistent evidence-led problem-solving narrative across portfolio pages. */
+.approach-domain{display:block;color:var(--accent);font-size:12px;font-weight:700;margin-top:10px;line-height:1.35}
+#home .executive-expertise h2{font-size:clamp(19px,2.1vw,23px);letter-spacing:-.035em}
+#home .executive-expertise p{max-width:35ch}
+.project-framework{display:grid;gap:9px;margin:10px 0 0;padding:12px 0 0;border-top:1px solid var(--line);min-width:0}
+.project-framework>div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;align-items:baseline}
+.project-framework dt{font-size:12px;font-weight:700;color:var(--accent);margin:0}
+.project-framework dd{font-size:13px;color:var(--muted);line-height:1.5;margin:0;overflow-wrap:anywhere}
+.project-framework>div:last-child dd{color:var(--ink)}
+.home-framework{margin:2px 0 15px}
+.executive-card-copy .card-action{margin-top:auto}
+#work .v5-project .module-count{margin-top:12px}
+#work .v5-project .meta-link{margin-top:15px}
+.framework-detail article h3{color:var(--accent)}
+.framework-detail article:last-child{grid-column:auto}
+.archive-callout{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:22px;background:var(--soft);border-left:3px solid var(--accent);padding:20px 24px;margin:0 0 25px}
+.archive-callout h2{font-size:clamp(19px,2.4vw,25px);line-height:1.2;letter-spacing:-.035em;margin-bottom:6px}
+.archive-callout p{font-size:14px;line-height:1.55;color:var(--muted);max-width:72ch}
+.archive-callout .primary{white-space:nowrap;text-align:center}
+.pub-group-purpose{color:var(--muted);font-size:14px;line-height:1.5;margin:-2px 0 14px;max-width:76ch}
+.pub-record .pub-question,.pub-record .pub-contribution{margin-top:5px}
+.pub-record .pub-question b,.pub-record .pub-contribution b{display:inline;color:var(--accent);font-size:12px;font-weight:700;margin-right:7px}
+.pub-record .pub-citation{font-size:12px;margin-top:6px}
+@media(max-width:850px){.archive-callout{grid-template-columns:1fr;gap:12px;padding:18px 20px}.archive-callout .primary{justify-self:start;white-space:normal}}
+@media(max-width:650px){
+  #home .executive-expertise h2{font-size:19px}
+  #home .executive-expertise p{max-width:none}
+  .approach-domain{margin-top:5px}
+  .project-framework>div{grid-template-columns:62px minmax(0,1fr);gap:7px}
+  .archive-callout{padding:16px;margin-bottom:20px}
+  .archive-callout .primary{width:100%;min-height:44px}
+  .pub-group-purpose{font-size:13px}
+  .pub-record .pub-question,.pub-record .pub-contribution{margin-top:7px}
+}
