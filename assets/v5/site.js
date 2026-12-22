@@ -34,11 +34,118 @@ if(typeof document!=="undefined"){
   $("run-match").addEventListener("click",showMatch);$("doc-ref").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();showMatch()}});$("next-sample").addEventListener("click",()=>{example=(example+1)%examples.length;$("doc-ref").value=examples[example];showMatch()});
   const routes=Array.from(document.querySelectorAll("[data-route]"));
   const links=Array.from(document.querySelectorAll(".nav a[href^='#']"));
+
+  // Motion is progressive enhancement; content, hash routing and keyboard navigation remain intact.
+  const motionPreference=window.matchMedia("(prefers-reduced-motion: reduce)");
+  const finePointer=window.matchMedia("(hover: hover) and (pointer: fine)");
+  const revealSelector=[
+    ".executive-expertise > article",".executive-section .section-head",".executive-grid > article",
+    ".journey-grid > article",".output-grid > a","#work-grid > .project",
+    ".pub-group-head",".pub-record",".pub-related",".timeline-record",".skills > div",
+    ".cv-links > a",".detail-body > article",".case-workstreams > article",".research-highlights > article"
+  ].join(",");
+  let motionRoute=null,revealObserver=null,scrollFrame=0;
+  let revealed=new WeakSet();
+  const ongoing=new Set(),pending=new Set();
+  const cursorLabel=document.createElement("div");
+  cursorLabel.className="motion-cursor";cursorLabel.setAttribute("aria-hidden","true");
+  cursorLabel.textContent="View case study ↗";cursorLabel.hidden=true;document.body.append(cursorLabel);
+  const supportsMotion=typeof Element.prototype.animate==="function";
+  function canAnimate(){return supportsMotion&&!motionPreference.matches}
+  function playMotion(el,frames,options){
+    if(!canAnimate())return;
+    const animation=el.animate(frames,options);ongoing.add(animation);
+    const release=()=>{ongoing.delete(animation);animation.cancel()};
+    animation.onfinish=release;animation.oncancel=()=>ongoing.delete(animation);
+  }
+  function showReveal(el,delay=0,animate=true){
+    if(revealed.has(el))return;
+    revealed.add(el);pending.delete(el);revealObserver?.unobserve(el);
+    el.classList.remove("motion-waiting");
+    if(animate)playMotion(el,[{opacity:0,transform:"translateY(13px)"},{opacity:1,transform:"translateY(0)"}],
+      {duration:370,delay,fill:"both",easing:"cubic-bezier(.2,.75,.25,1)"});
+  }
+  function prepareReveals(){
+    if(!motionRoute||!canAnimate()||!revealObserver)return;
+    motionRoute.querySelectorAll(revealSelector).forEach(el=>{
+      if(revealed.has(el)||pending.has(el)||!el.getClientRects().length)return;
+      // Above-the-fold content is immediately usable; only below-fold items wait.
+      if(el.getBoundingClientRect().top<window.innerHeight-20){revealed.add(el);return}
+      pending.add(el);el.classList.add("motion-waiting");revealObserver.observe(el);
+    });
+  }
+  function resetMotion(){
+    revealObserver?.disconnect();revealObserver=null;
+    pending.forEach(el=>el.classList.remove("motion-waiting"));pending.clear();
+    ongoing.forEach(a=>a.cancel());ongoing.clear();revealed=new WeakSet();
+    if(motionRoute)motionRoute.querySelectorAll(".motion-parallax").forEach(el=>{
+      el.classList.remove("motion-parallax");el.style.removeProperty("--motion-photo-offset");el.style.removeProperty("--motion-portrait-position");
+    });
+    cursorLabel.hidden=true;
+  }
+  function updateParallax(){
+    scrollFrame=0;
+    if(!motionRoute||motionPreference.matches||!finePointer.matches)return;
+    const height=window.innerHeight;
+    motionRoute.querySelectorAll(".executive-portrait img,.editorial-research-cover img").forEach(img=>{
+      if(!img.getClientRects().length)return;
+      const box=img.parentElement.getBoundingClientRect();
+      if(box.bottom<0||box.top>height)return;
+      // Background image moves a few pixels more slowly than its content frame.
+      const progress=Math.max(-1,Math.min(1,(height/2-(box.top+box.height/2))/(height/2)));
+      img.classList.add("motion-parallax");
+      img.style.setProperty("--motion-photo-offset",(progress*5).toFixed(2)+"px");
+      img.style.setProperty("--motion-portrait-position",(29+progress*8).toFixed(2)+"%");
+    });
+  }
+  function scheduleParallax(){if(!scrollFrame)scrollFrame=requestAnimationFrame(updateParallax)}
+  function startRouteMotion(target,transition){
+    resetMotion();motionRoute=target;
+    if(canAnimate()){
+      if(transition)playMotion(target,[{opacity:.35,transform:"translateY(6px)"},{opacity:1,transform:"translateY(0)"}],
+        {duration:250,easing:"cubic-bezier(.2,.75,.25,1)"});
+      if("IntersectionObserver" in window){
+        revealObserver=new IntersectionObserver(entries=>{
+          const ready=entries.filter(e=>e.isIntersecting&&pending.has(e.target)&&motionRoute?.contains(e.target))
+            .sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top||a.boundingClientRect.left-b.boundingClientRect.left);
+          ready.forEach((entry,index)=>showReveal(entry.target,Math.min(index,3)*55));
+        },{rootMargin:"0px 0px -3% 0px",threshold:0});
+        prepareReveals();
+      }
+    }
+    scheduleParallax();
+  }
+  // Respond to filtering without replaying cards the visitor has already read.
+  if("MutationObserver" in window)new MutationObserver(()=>{if(motionRoute?.id==="work")prepareReveals()})
+    .observe($("work-grid"),{subtree:true,attributes:true,attributeFilter:["hidden"]});
+  document.addEventListener("focusin",e=>{
+    const el=e.target.closest?.(".motion-waiting");
+    if(el)showReveal(el,0,false);
+    ongoing.forEach(a=>{if(a.effect?.target?.contains(e.target)&&a.effect.target!==motionRoute)a.finish()});
+    cursorLabel.hidden=true;
+  });
+  document.addEventListener("pointermove",e=>{
+    if(!finePointer.matches||e.pointerType==="touch"){cursorLabel.hidden=true;return}
+    const thumb=e.target.closest?.("a.project-link .v5-thumb");
+    if(!thumb||!motionRoute?.contains(thumb)){cursorLabel.hidden=true;return}
+    cursorLabel.hidden=false;
+    const x=Math.min(e.clientX+16,window.innerWidth-cursorLabel.offsetWidth-10);
+    const y=Math.min(e.clientY+18,window.innerHeight-cursorLabel.offsetHeight-10);
+    cursorLabel.style.transform="translate3d("+Math.max(8,x)+"px,"+Math.max(8,y)+"px,0)";
+  },{passive:true});
+  document.addEventListener("pointerleave",()=>{cursorLabel.hidden=true});
+  window.addEventListener("blur",()=>{cursorLabel.hidden=true});
+  window.addEventListener("scroll",()=>{cursorLabel.hidden=true;scheduleParallax()},{passive:true});
+  window.addEventListener("resize",()=>{cursorLabel.hidden=true;prepareReveals();scheduleParallax()},{passive:true});
+  motionPreference.addEventListener?.("change",()=>{if(motionRoute)startRouteMotion(motionRoute,false)});
+  finePointer.addEventListener?.("change",()=>{if(motionRoute)startRouteMotion(motionRoute,false)});
   function renderRoute(focus=false){let hash=location.hash.slice(1);if(hash==="main")return;const target=routes.find(r=>r.id===hash)||routes.find(r=>r.id==="home");
+    const changed=motionRoute!==target;
     routes.forEach(r=>r.hidden=r!==target);const current=target.id.startsWith("case-")||target.id.startsWith("demo-")?"work":target.id;
     links.forEach(link=>{const active=link.hash==="#"+current;link.classList.toggle("active",active);if(active)link.setAttribute("aria-current","page");else link.removeAttribute("aria-current")});
     const heading=target.querySelector("h1");document.title=(target.id==="home"?"Inwoo Lee — Strategic Intelligence & Applied Analytics":heading.textContent+" | Inwoo Lee");
     window.scrollTo(0,0);if(focus&&heading){heading.setAttribute("tabindex","-1");heading.focus({preventScroll:true})}
+    if(changed)startRouteMotion(target,focus);
   }
   window.addEventListener("hashchange",()=>renderRoute(true));renderRoute();
 
