@@ -39,7 +39,7 @@ if(typeof document!=="undefined"){
   const motionPreference=window.matchMedia("(prefers-reduced-motion: reduce)");
   const finePointer=window.matchMedia("(hover: hover) and (pointer: fine)");
   const revealSelector=[
-    ".executive-expertise > article",".executive-section .section-head",".executive-grid > article",
+    ".executive-expertise > article",".capability-grid > article",".executive-section .section-head",".executive-grid > article",
     ".journey-grid > article",".output-grid > a","#work-grid > .project",
     ".pub-group-head",".pub-record",".pub-related",".timeline-record",".skills > div",
     ".cv-links > a",".detail-body > article",".case-workstreams > article",".research-highlights > article"
@@ -143,7 +143,7 @@ if(typeof document!=="undefined"){
     const changed=motionRoute!==target;
     routes.forEach(r=>r.hidden=r!==target);const current=target.id.startsWith("case-")||target.id.startsWith("demo-")?"work":target.id;
     links.forEach(link=>{const active=link.hash==="#"+current;link.classList.toggle("active",active);if(active)link.setAttribute("aria-current","page");else link.removeAttribute("aria-current")});
-    const heading=target.querySelector("h1");document.title=(target.id==="home"?"Inwoo Lee — Strategic Intelligence & Applied Analytics":heading.textContent+" | Inwoo Lee");
+    const heading=target.querySelector("h1");document.title=(target.id==="home"?"Inwoo Lee — Business Analytics & Strategic Intelligence":heading.textContent+" | Inwoo Lee");
     window.scrollTo(0,0);if(focus&&heading){heading.setAttribute("tabindex","-1");heading.focus({preventScroll:true})}
     if(changed)startRouteMotion(target,focus);
   }

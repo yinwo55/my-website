@@ -209,3 +209,43 @@ a.project-link .v5-thumb{cursor:pointer}
   .project-proof{gap:12px}
   .detail>.project-editorial-photo{aspect-ratio:16/10}
 }
+
+/* Recruiter-first positioning and evidence-led project narrative. */
+#home .executive-hero h1{font-size:clamp(32px,4vw,54px);line-height:1.12;letter-spacing:-.045em;text-wrap:pretty;max-width:790px}
+#home .executive-hero-copy>p:not(.executive-position){max-width:66ch}
+#home .executive-expertise{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-block:22px 25px}
+#home .executive-expertise article{min-width:0}
+#home .executive-expertise h2{font-size:clamp(17px,2vw,22px);margin-bottom:7px}
+#home .executive-expertise p{font-size:14px;line-height:1.5}
+#home .executive-capabilities{padding-block:clamp(27px,3.2vw,43px);border-top:1px solid var(--line);background:var(--bg)}
+#home .executive-capabilities .section-head{margin-bottom:20px}
+.capability-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.8vw,34px)}
+.capability-grid article{min-width:0;border-top:2px solid #a2bdc7;padding:14px 0 0;display:flex;flex-direction:column;gap:8px}
+.capability-grid h3{font-size:clamp(17px,2vw,22px);line-height:1.25;letter-spacing:-.025em}
+.capability-grid p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}
+.capability-grid .link{font-size:13px;align-self:flex-start;margin-top:auto;padding-top:5px}
+.research-path{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:20px;align-items:center;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.research-path h3{font-size:17px;margin-bottom:5px;line-height:1.3}
+.research-path p{font-size:14px;color:var(--muted);line-height:1.55;max-width:65ch}
+.research-path .link{font-size:13px}
+#home .executive-card-copy .home-framework{gap:8px}
+@media(max-width:900px){
+  #home .executive-hero h1{font-size:clamp(32px,4.6vw,45px)}
+  #home .executive-expertise{gap:12px}
+  #home .executive-expertise article+article{padding-left:14px}
+  .research-path{grid-template-columns:1fr 1fr;gap:12px}
+  .research-path>div{grid-column:1/-1}
+}
+@media(max-width:650px){
+  #home .executive-hero h1{font-size:clamp(30px,7.8vw,40px);line-height:1.12;letter-spacing:-.045em}
+  #home .executive-expertise{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;padding-block:19px}
+  #home .executive-expertise article,#home .executive-expertise article+article{border:0;padding:0}
+  #home .executive-expertise h2{font-size:18px}
+  #home .executive-expertise p{font-size:13px}
+  #home .executive-capabilities{padding-block:24px}
+  .capability-grid{grid-template-columns:1fr;gap:18px}
+  .capability-grid article{padding-top:12px}
+  .capability-grid h3{font-size:18px}
+  .research-path{grid-template-columns:1fr;gap:10px}
+  .research-path>div{grid-column:auto}
+}

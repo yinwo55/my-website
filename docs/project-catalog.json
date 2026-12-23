@@ -11,7 +11,13 @@
       "ETA integrated operations dashboard",
       "ERP data acquisition automation",
       "Import / Local ETA data integration"
-    ]
+    ],
+    "framework": {
+      "diagnose": "Fragmented order and delivery records obscured exceptions and follow-up priorities.",
+      "analyze": "Mapped delivery stages, integrated records and identified overdue or missing dates.",
+      "build": "Developed a dashboard with automated ingestion, exception flags and action tracking.",
+      "deliver": "Provided a structured way to prioritize delivery follow-up; components implemented and tested."
+    }
   },
   {
     "id": "rfq",
@@ -24,7 +30,13 @@
     "workstreams": [
       "Request processing analytics & dashboard development",
       "Request data quality improvement"
-    ]
+    ],
+    "framework": {
+      "diagnose": "Growing request volumes made processing delays and outstanding work difficult to see.",
+      "analyze": "Measured turnaround in business days, overdue cohorts and processing-stage delays.",
+      "build": "Developed reporting measures, dashboard visualizations and record-quality checks.",
+      "deliver": "Delivered an interim analysis and measures for a consolidated business report."
+    }
   },
   {
     "id": "service",
@@ -37,7 +49,13 @@
     "workstreams": [
       "Client performance reporting",
       "Customer engagement & process improvement"
-    ]
+    ],
+    "framework": {
+      "diagnose": "Customers needed credible evidence of progress on delayed requests and aged orders.",
+      "analyze": "Defined turnaround, aged-backlog and processing indicators; compared equivalent periods.",
+      "build": "Built comparative performance charts with explicit metric definitions and consistent time windows.",
+      "deliver": "Shared reports with customers and internal teams to communicate progress and prioritize follow-up."
+    }
   },
   {
     "id": "matching",
@@ -50,7 +68,13 @@
     "workstreams": [
       "Month-end document reconciliation",
       "Exception review"
-    ]
+    ],
+    "framework": {
+      "diagnose": "Manually matching scanned delivery documents to transaction records created repetitive work.",
+      "analyze": "Extracted and normalized document references; classified matches and exceptions.",
+      "build": "Built OCR-assisted reference extraction, indexed matching and exception reports.",
+      "deliver": "Generated reconciliation outputs for human review, including uncertain matches."
+    }
   },
   {
     "id": "townhall",
@@ -60,16 +84,28 @@
     "problem": "Identified team-level operational bottlenecks and presented structural improvements at the company-wide Town Hall.",
     "outcome": "Placed third in the company-wide individual presentation competition.",
     "demo": false,
-    "workstreams": []
+    "workstreams": [],
+    "framework": {
+      "diagnose": "Recurring operational issues pointed to structural challenges rather than isolated incidents.",
+      "analyze": "Organized team-level bottlenecks into a coherent improvement proposal.",
+      "build": "Formulated structural improvement proposals addressing team-level bottlenecks.",
+      "deliver": "Presented company-wide and placed third in the individual presentation competition."
+    }
   },
   {
     "id": "eda",
     "category": "research",
-    "title": "Empirical modeling & event data",
+    "title": "Empirical Modeling & Event Data",
     "period": "2026 · Quantitative research",
     "problem": "Applied statistical exploration and visualization to complex event data.",
     "outcome": "Produced an analysis report with statistical methods and visualizations.",
-    "demo": false
+    "demo": false,
+    "framework": {
+      "diagnose": "Complex event data required careful exploration before meaningful inference.",
+      "analyze": "Applied statistical modeling, model comparison and visualization.",
+      "build": "Developed statistical models, diagnostic comparisons and visualizations.",
+      "deliver": "Produced a quantitative analysis report explaining patterns and relationships."
+    }
   },
   {
     "id": "iceberg",
@@ -78,25 +114,43 @@
     "period": "2025 · Doctoral research",
     "problem": "Analyzed social media content to understand the strategic goals, messaging patterns and target audiences of China's information operations.",
     "outcome": "Produced a working paper examining how online messaging relates to broader geopolitical objectives.",
-    "demo": false
+    "demo": false,
+    "framework": {
+      "diagnose": "Surface-level messages alone could not explain broader information-operation objectives.",
+      "analyze": "Compared state-linked and regular social media content using computational text analysis.",
+      "build": "Developed a computational text-analysis approach for comparing messaging patterns.",
+      "deliver": "Produced a working paper examining strategic objectives and messaging patterns."
+    }
   },
   {
     "id": "technology",
     "category": "research",
-    "title": "AI, semiconductor & technology competition",
+    "title": "AI, Semiconductor & Technology Competition",
     "period": "2025 & 2023 · Policy research",
     "problem": "Analyzed strategic implications of AI discourse and semiconductor competition.",
     "outcome": "Published policy analyses on emerging technology and strategic risk.",
-    "demo": false
+    "demo": false,
+    "framework": {
+      "diagnose": "Technology competition raises strategic risks beyond technical capabilities alone.",
+      "analyze": "Synthesized policy documents, technology-sector context and comparative reasoning.",
+      "build": "Developed policy analyses connecting AI discourse and semiconductor competition to strategic implications.",
+      "deliver": "Published policy reports on emerging technology and strategic risk."
+    }
   },
   {
     "id": "mofa",
     "category": "research",
-    "title": "Korea–China future relations action plan",
+    "title": "Korea–China Future Relations Action Plan",
     "period": "2022 · Sungkyun Institute for China Studies",
     "problem": "Translated bilateral policy recommendations into implementable strategic roadmaps.",
     "outcome": "Contributed to a five-month Ministry of Foreign Affairs policy research project and final report.",
-    "demo": false
+    "demo": false,
+    "framework": {
+      "diagnose": "Bilateral policy recommendations needed a practical implementation roadmap.",
+      "analyze": "Supported data collection, literature review, expert consultation and analysis of 13 proposals.",
+      "build": "Contributed to drafting an implementation roadmap based on bilateral recommendations.",
+      "deliver": "Contributed to a five-month commissioned government report and action plan."
+    }
   },
   {
     "id": "corporate",
@@ -105,7 +159,13 @@
     "period": "2021–2022 · Sungkyun Institute for China Studies",
     "problem": "Delivered C-level business intelligence on political, regulatory, economic and market developments in China to inform executive decision-making.",
     "outcome": "Produced 24 business intelligence reports over 12 months for C-level executives, supporting corporate strategic planning.",
-    "demo": false
+    "demo": false,
+    "framework": {
+      "diagnose": "Executives needed timely insight into China’s changing market, policy and regulatory environment.",
+      "analyze": "Synthesized Mandarin-language sources, expert commentary and business implications.",
+      "build": "Developed recurring, business-focused briefings from Mandarin-language research and expert commentary.",
+      "deliver": "Delivered 24 intelligence reports over 12 months to C-level executives."
+    }
   },
   {
     "id": "data",
@@ -114,7 +174,13 @@
     "period": "2021 · Sungkyun Institute for China Studies",
     "problem": "Analyzed the relationship between data governance and U.S.–China strategic competition.",
     "outcome": "Published peer-reviewed research in Korea & World Politics.",
-    "demo": false
+    "demo": false,
+    "framework": {
+      "diagnose": "Conventional accounts of strategic rivalry understate the role of data as a resource.",
+      "analyze": "Synthesized digital policy, Chinese-language primary sources and political economy.",
+      "build": "Developed a framework connecting data governance with interstate strategic rivalry.",
+      "deliver": "Published the peer-reviewed framework in Korea & World Politics."
+    }
   },
   {
     "id": "commissioned",
@@ -131,6 +197,12 @@
       "2021": 10,
       "2022": 10,
       "2023": 3
+    },
+    "framework": {
+      "diagnose": "Public and private institutions needed research that addressed complex strategic decisions.",
+      "analyze": "Coordinated research, comparative data, evidence synthesis and expert consultation.",
+      "build": "Helped develop briefings, policy roadmaps, comparative data frameworks and institutional programs.",
+      "deliver": "Contributed to 30 documented project archive entries across research roles."
     }
   }
 ]
