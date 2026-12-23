@@ -1,100 +1,109 @@
-% Inwoo Lee | Professional Resume | December 2026
-% Compile with pdfLaTeX (twice for links), or upload to Overleaf.
-% Public-facing version: no employer-owned code, internal metrics, client names,
-% proprietary datasets, or confidential document content.
-\documentclass[10pt,letterpaper]{article}
-\usepackage[utf8]{inputenc}
-\usepackage[margin=0.68in]{geometry}
+%-------------------------
+% Resume in LaTeX
+% Author of original template: Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License: MIT
+% Inwoo Lee -- Business Analytics & Strategic Intelligence
+% Public-facing one-page resume; compile with pdfLaTeX.
+%-------------------------
+\documentclass[letterpaper,10pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage{xcolor}
-\usepackage[hidelinks,pdftitle={Inwoo Lee - Professional Resume},pdfauthor={Inwoo Lee}]{hyperref}
+\usepackage[hidelinks,pdftitle={Inwoo Lee - Resume},pdfauthor={Inwoo Lee}]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
 \input{glyphtounicode}
-\pdfgentounicode=1
-\pdfmapfile{+cm.map}
-\definecolor{ink}{HTML}{142B37}
-\definecolor{accent}{HTML}{1D6078}
-\definecolor{muted}{HTML}{43535C}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-\renewcommand{\familydefault}{\sfdefault}
-\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.65in}
+\addtolength{\textheight}{1.35in}
+\urlstyle{same}
 \raggedbottom
 \raggedright
-\linespread{1.04}
-\urlstyle{same}
-\setlist[itemize]{leftmargin=14pt,label=$\bullet$,itemsep=2pt,topsep=3pt,parsep=0pt,partopsep=0pt}
-\newcommand{\resumeSection}[1]{\vspace{8pt}{\large\bfseries\color{ink} #1}\par\vspace{3pt}{\color{accent}\hrule height 0.55pt}\vspace{5pt}}
-\newcommand{\role}[4]{\textbf{#1}\hfill{\small\color{muted} #2}\par\textit{#3}\hfill{\small\color{muted} #4}\par}
-\newcommand{\project}[2]{\textbf{#1}\par{#2}\par\vspace{5pt}}
-\newcommand{\edu}[3]{\textbf{#1}\hfill{\small\color{muted} #2}\par #3\par\vspace{4pt}}
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\vspace{-3pt}\scshape\raggedright\large}{}{0em}{}[\titlerule\vspace{-4pt}]
+\pdfgentounicode=1
+\pdfmapfile{+cm.map}
+\setlength{\footskip}{5pt}
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \small #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-4pt}
+}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={},itemsep=3pt,topsep=3pt,parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in,itemsep=1pt,topsep=3pt,parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
 \begin{document}
-{\fontsize{25}{28}\selectfont\bfseries\color{ink} Inwoo Lee}\par
-\vspace{3pt}
-{\large\bfseries\color{accent} Strategic Intelligence \& Applied Analytics}\par
-\vspace{5pt}
-Michigan, United States $\vert$ Open to relocation\par
-\href{mailto:yonwo55@gmail.com}{yonwo55@gmail.com} $\vert$
-\href{https://www.linkedin.com/in/inwoo-lee-0b4584129/}{LinkedIn} $\vert$
-\href{https://my-website-peach-theta.vercel.app}{Portfolio}\par
-\resumeSection{Professional Summary}
-Strategy and analytics professional combining rigorous research, graduate training in applied statistics, and hands-on business execution. Diagnose operational and strategic problems, translate complex evidence into decision-ready insights, and build practical reporting and automation solutions. Experience spans corporate operations, executive intelligence, commissioned government research, and cross-functional stakeholder communication.
+\begin{center}
+  \textbf{\Large \scshape Inwoo Lee} \\ \vspace{2pt}
+  \small Business Analytics \& Strategic Intelligence \\ \vspace{2pt}
+  \small Michigan, USA (Open to relocation) $|$ (812) 803-8776 $|$
+  \href{mailto:yonwo55@gmail.com}{\underline{yonwo55@gmail.com}} $|$
+  \href{https://my-website-yinwo55s-projects.vercel.app/}{\underline{Portfolio}} $|$
+  \href{https://www.linkedin.com/in/inwoo-lee-0b4584129/}{\underline{LinkedIn}}
+\end{center}
+\vspace{-5pt}
+\small
+Analytics and strategy professional with an M.S. in Applied Statistics and experience in business operations, executive intelligence, and government-commissioned research. Identify root causes, quantify performance gaps, build data solutions, and turn evidence into actionable recommendations for decision-makers.
 
-\resumeSection{Core Competencies}
-Business intelligence and performance analytics; root-cause diagnosis and process improvement; strategic intelligence and market risk; statistical modeling and research design; data integration and workflow automation; executive reporting and stakeholder communication.
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading{SERVEONE America}{Michigan, USA}{Account Specialist}{Sep 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built an integrated delivery analytics dashboard combining ERP order and purchase records, with automated data collection, delivery risk flags, and prioritized follow-up.}
+\resumeItem{Analyzed quotation turnaround, overdue requests, aging backlogs, and order-processing milestones; standardized KPI definitions and investigated data inconsistencies.}
+\resumeItem{Delivered client-facing performance reports comparing equivalent periods and backlog cohorts; translated findings into improvement priorities with customers and cross-functional teams.}
+\resumeItem{Developed OCR-assisted month-end reconciliation with automated reference extraction, record matching, and exception reporting for human verification.}
+\resumeItem{Diagnosed structural team bottlenecks and proposed process improvements at the corporate Town Hall; placed \textbf{3rd company-wide} in the individual presentation competition.}
+\resumeItemListEnd
+\resumeSubheading{Indiana University Bloomington}{Bloomington, IN}{Associate Instructor}{Aug 2023 -- May 2026}
+\resumeItemListStart
+\resumeItem{Applied NLP, topic modeling, and regression to Chinese information operations and AI policy research; designed and delivered six undergraduate courses and mentored 100+ students in research methods and analytical communication.}
+\resumeItemListEnd
+\resumeSubheading{Korea Economic Cooperation Institute (KECI)}{Seoul, Korea}{Research Associate}{Feb 2023 -- Jul 2023}
+\resumeItemListStart
+\resumeItem{Contributed to comparative socioeconomic data frameworks and policy assessments on the Korean Peninsula, synthesizing evidence under information constraints.}
+\resumeItemListEnd
+\resumeSubheading{Sungkyun Institute for China Studies (SICS)}{Seoul, Korea}{Research Associate (promoted from Research Assistant)}{Sep 2019 -- Feb 2023}
+\resumeItemListStart
+\resumeItem{Produced \textbf{24 executive intelligence reports over 12 months} for C-level decision-makers, synthesizing Mandarin-language sources on Chinese market, regulatory, economic, and geopolitical developments.}
+\resumeItem{Led or contributed to commissioned research and advisory engagements spanning 30 documented projects and recurring program entries; coordinated experts, budgets, timelines, and deliverables.}
+\resumeItem{Contributed to a five-month Ministry of Foreign Affairs study translating 13 bilateral recommendations into implementation roadmaps; edited Korean- and English-language policy publications.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-5pt}
 
-\resumeSection{Professional Experience}
-\role{SERVEONE America}{Michigan, United States}{Account Specialist}{Sep 2026 -- Present}
-\begin{itemize}
-\item Identify operational bottlenecks in order fulfillment and customer request processing; translate recurring issues into analytical workstreams and structured improvement priorities.
-\item Develop integrated delivery analytics, combining order and purchase records to flag exceptions, improve visibility and coordinate follow-up actions.
-\item Produce client-facing performance reports on turnaround times, overdue requests, aged-order clearance and processing milestones; communicate observed trends and improvement priorities to customers and internal stakeholders.
-\item Build ERP data collection and refresh components and OCR-assisted reconciliation workflows to reduce repetitive review and support human verification.
-\end{itemize}
-\vspace{4pt}
-\role{Indiana University Bloomington}{Bloomington, IN}{Associate Instructor}{Aug 2023 -- May 2026}
-\begin{itemize}
-\item Conducted doctoral-level research and applied computational text analysis, topic modeling and statistical modeling to complex political and information environments.
-\item Designed and delivered six undergraduate courses; mentored an average of 100 students per semester in research design, data analysis and analytical writing.
-\end{itemize}
-\vspace{4pt}
-\role{Korea Economic Cooperation Institute}{Seoul, South Korea}{Research Associate}{Mar 2023 -- Jul 2023}
-\begin{itemize}
-\item Contributed to government-oriented research and comparative socioeconomic data frameworks on the Korean Peninsula; synthesized open-source evidence for policy assessments.
-\end{itemize}
-\vspace{4pt}
-\role{Sungkyun Institute for China Studies}{Seoul, South Korea}{Research Associate (promoted from Research Assistant)}{Sep 2019 -- Feb 2023}
-\begin{itemize}
-\item Produced 24 executive business intelligence reports over 12 months, synthesizing Chinese-language policy, market, and regulatory developments into decision-relevant analysis for C-level stakeholders.
-\item Contributed to 30 documented commissioned research projects across policy research, strategic advisory, data frameworks and institutional programs; coordinated experts, timelines, deliverables and project budgets.
-\item Developed a strategic technology research framework adopted by the Institute for National Security Strategy; edited Korean- and English-language policy publications.
-\end{itemize}
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading{Indiana University Bloomington}{Bloomington, IN}{M.S. in Applied Statistics}{2026}
+\resumeItem{Doctoral-level studies in Political Science (full tuition funding and graduate stipend, 2023--2026).}
+\resumeSubheading{Sungkyunkwan University}{Seoul, Korea}{M.A. Political Science; B.A. Political Science; B.A. Economics}{2013 -- 2021}
+\resumeSubheading{Renmin University of China}{Beijing, China}{Law \& Politics; Government-funded exchange program}{2017}
+\resumeSubHeadingListEnd
+\vspace{-5pt}
 
-\newpage
-{\large\bfseries\color{ink} Inwoo Lee}\hfill{\small\color{muted} Strategic Intelligence \& Applied Analytics}\par
-
-\resumeSection{Selected Projects \& Analytical Contributions}
-\project{Operational Intelligence \& Delivery Analytics Platform \hfill 2026}{Diagnosed fragmented order and delivery records; integrated data and designed exception prioritization, order-stage views and action tracking. Implemented and tested data acquisition and update components, while enabling structured operational follow-up.}
-\project{Customer Request Analytics \& Performance Reporting \hfill 2026}{Defined business-day turnaround and overdue metrics, separated historical backlog from newly overdue requests, compared equivalent periods, and investigated data inconsistencies. Translated results into customer-facing reports and improvement priorities.}
-\project{Intelligent Document Processing \& Reconciliation \hfill 2026}{Developed an OCR-assisted document matching workflow using reference extraction, key normalization, indexed matching and exception reports for human review.}
-\project{Operational Improvement Proposal \& Town Hall \hfill 2026}{Identified team-level structural bottlenecks, formulated practical improvement proposals and presented them at a company-wide Town Hall. Awarded third place in the individual presentation competition.}
-\project{Executive Business Intelligence \& Policy Advisory \hfill 2021--2022}{Synthesized Mandarin-language primary sources and expert commentary into 24 executive reports. Contributed to a five-month Korean Ministry of Foreign Affairs study translating 13 bilateral recommendations and proposals into implementation roadmaps.}
-
-\resumeSection{Education}
-\edu{Indiana University Bloomington}{2026}{M.S. in Applied Statistics; doctoral-level studies in Political Science (full tuition funding and graduate stipend).}
-\edu{Sungkyunkwan University}{2013--2021}{M.A. in Political Science; B.A. in Politics and Diplomacy; B.A. in Economics.}
-\edu{Renmin University of China}{2017}{Government-funded international exchange program, Law and Politics.}
-
-\resumeSection{Technical Skills \& Languages}
-\textbf{Analytics:} Python, R, Excel, regression modeling, statistical research design, data visualization, computational text analysis, topic modeling (BERTopic, LDA, NMF).\par
-\vspace{3pt}
-\textbf{Applied workflows:} data integration, ERP data collection, OCR, document matching, data quality checks, dashboard development, performance reporting.\par
-\vspace{3pt}
-\textbf{Languages:} Korean (native), English (fluent), Mandarin (proficient; primary-source research).
-
-\resumeSection{Selected Research \& Publications}
-\begin{itemize}
-\item \textit{Data as a Strategic Resource: China's Data Strategy and the Transformation of U.S.-China Rivalry.} Peer-reviewed article, \textit{Korea \& World Politics} (2021).
-\item \textit{Revealing the Iceberg: Reassessing the Goals, Strategies, and Targets of China's Information Operations.} Working paper (2025); computational text analysis and statistical modeling.
-\item Policy reports on AI competition, semiconductor supply chains, and geopolitical risk; full publication and commissioned-project records are available through the portfolio.
-\end{itemize}
+\section{Skills \& Selected Research}
+\resumeSubHeadingListStart
+\resumeItem{\textbf{Analytics:} Python, R, Excel, regression, statistical research design, data integration, data quality checks, visualization, NLP, topic modeling, OCR, dashboard development, KPI reporting.}
+\resumeItem{\textbf{Strategy:} Root-cause analysis, process improvement, strategic intelligence, market and geopolitical risk, executive reporting, stakeholder communication.}
+\resumeItem{\textbf{Research:} \textit{Data as a Strategic Resource} (peer-reviewed, 2021); \textit{Revealing the Iceberg} (working paper, 2025); policy reports on AI and semiconductor competition. Full research portfolio online.}
+\resumeItem{\textbf{Languages:} Korean (native), English (fluent), Mandarin (proficient; primary-source research).}
+\resumeSubHeadingListEnd
 \end{document}
