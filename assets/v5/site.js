@@ -14,7 +14,7 @@ if(typeof document!=="undefined"){
   const filters=Array.from(document.querySelectorAll(".filter[data-filter]")), projects=Array.from(document.querySelectorAll("#work-grid .project"));
   let activeFilter="all";
   function refreshWork(){const query=$("work-search").value.trim().toLowerCase();let count=0;
-    projects.forEach(project=>{const match=activeFilter==="all"||project.dataset.kind===activeFilter||(activeFilter==="demo"&&project.dataset.demo==="true");const show=match&&(project.textContent+" "+(project.dataset.search||"")).toLowerCase().includes(query);project.hidden=!show;if(show)count++});
+    projects.forEach(project=>{const match=activeFilter==="all"||project.dataset.kind===activeFilter||(activeFilter==="demo"&&project.dataset.demo==="true");const caseId=project.querySelector("a.project-link")?.hash.slice(1);const caseText=caseId?$(caseId)?.textContent||"":"";const show=match&&(project.textContent+" "+(project.dataset.search||"")+" "+caseText).toLowerCase().includes(query);project.hidden=!show;if(show)count++});
     $("work-count").textContent=count+" "+(count===1?"project":"projects");$("no-results").hidden=count!==0;
   }
   filters.forEach(button=>button.addEventListener("click",()=>{activeFilter=button.dataset.filter;filters.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));refreshWork()}));
