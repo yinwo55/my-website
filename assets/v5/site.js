@@ -151,3 +151,37 @@ if(typeof document!=="undefined"){
 
 }
 if(typeof module!=="undefined")module.exports={needsReview,filteredOrders,computeMetrics,normalizeRef,matchDocument};
+
+// The approach explorer uses manual activation and standard ARIA tab keyboard navigation.
+if(typeof document!=="undefined"){
+  const tablist=document.querySelector(".approach-tabs");
+  if(tablist){
+    const tabs=[...tablist.querySelectorAll("[role=tab]")];
+    let current=0;
+    function select(index,focus=false){
+      current=index;
+      tabs.forEach((tab,i)=>{
+        const active=i===index;
+        tab.setAttribute("aria-selected",String(active));
+        tab.tabIndex=active?0:-1;
+        const panel=document.getElementById(tab.getAttribute("aria-controls"));
+        panel.hidden=!active;
+      });
+      if(focus)tabs[index].focus();
+      const panel=document.getElementById(tabs[index].getAttribute("aria-controls"));
+      if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&panel.animate)
+        panel.animate([{opacity:.65,transform:"translateY(4px)"},{opacity:1,transform:"translateY(0)"}],{duration:180,easing:"ease-out"});
+    }
+    tabs.forEach((tab,i)=>tab.addEventListener("click",()=>select(i)));
+    tablist.addEventListener("keydown",e=>{
+      const from=tabs.indexOf(document.activeElement);if(from<0)return;
+      let to=from;
+      if(e.key==="ArrowRight")to=(from+1)%tabs.length;
+      else if(e.key==="ArrowLeft")to=(from+tabs.length-1)%tabs.length;
+      else if(e.key==="Home")to=0;
+      else if(e.key==="End")to=tabs.length-1;
+      else return;
+      e.preventDefault();select(to,true);
+    });
+  }
+}
