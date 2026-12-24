@@ -14,7 +14,7 @@ if(typeof document!=="undefined"){
   const filters=Array.from(document.querySelectorAll(".filter[data-filter]")), projects=Array.from(document.querySelectorAll("#work-grid .project"));
   let activeFilter="all";
   function refreshWork(){const query=$("work-search").value.trim().toLowerCase();let count=0;
-    projects.forEach(project=>{const match=activeFilter==="all"||project.dataset.kind===activeFilter||(activeFilter==="demo"&&project.dataset.demo==="true");const show=match&&project.textContent.toLowerCase().includes(query);project.hidden=!show;if(show)count++});
+    projects.forEach(project=>{const match=activeFilter==="all"||project.dataset.kind===activeFilter||(activeFilter==="demo"&&project.dataset.demo==="true");const show=match&&(project.textContent+" "+(project.dataset.search||"")).toLowerCase().includes(query);project.hidden=!show;if(show)count++});
     $("work-count").textContent=count+" "+(count===1?"project":"projects");$("no-results").hidden=count!==0;
   }
   filters.forEach(button=>button.addEventListener("click",()=>{activeFilter=button.dataset.filter;filters.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));refreshWork()}));
@@ -63,7 +63,7 @@ if(typeof document!=="undefined"){
     revealed.add(el);pending.delete(el);revealObserver?.unobserve(el);
     el.classList.remove("motion-waiting");
     if(animate)playMotion(el,[{opacity:0,transform:"translateY(13px)"},{opacity:1,transform:"translateY(0)"}],
-      {duration:370,delay,fill:"both",easing:"cubic-bezier(.2,.75,.25,1)"});
+      {duration:210,delay,fill:"both",easing:"cubic-bezier(.2,.75,.25,1)"});
   }
   function prepareReveals(){
     if(!motionRoute||!canAnimate()||!revealObserver)return;
@@ -102,13 +102,13 @@ if(typeof document!=="undefined"){
   function startRouteMotion(target,transition){
     resetMotion();motionRoute=target;
     if(canAnimate()){
-      if(transition)playMotion(target,[{opacity:.35,transform:"translateY(6px)"},{opacity:1,transform:"translateY(0)"}],
-        {duration:250,easing:"cubic-bezier(.2,.75,.25,1)"});
+      if(transition)playMotion(target,[{opacity:.75,transform:"translateY(3px)"},{opacity:1,transform:"translateY(0)"}],
+        {duration:170,easing:"cubic-bezier(.2,.75,.25,1)"});
       if("IntersectionObserver" in window){
         revealObserver=new IntersectionObserver(entries=>{
           const ready=entries.filter(e=>e.isIntersecting&&pending.has(e.target)&&motionRoute?.contains(e.target))
             .sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top||a.boundingClientRect.left-b.boundingClientRect.left);
-          ready.forEach((entry,index)=>showReveal(entry.target,Math.min(index,3)*55));
+          ready.forEach((entry,index)=>showReveal(entry.target,Math.min(index,2)*35));
         },{rootMargin:"0px 0px -3% 0px",threshold:0});
         prepareReveals();
       }
@@ -144,7 +144,7 @@ if(typeof document!=="undefined"){
     routes.forEach(r=>r.hidden=r!==target);const current=target.id.startsWith("case-")||target.id.startsWith("demo-")?"work":target.id;
     links.forEach(link=>{const active=link.hash==="#"+current;link.classList.toggle("active",active);if(active)link.setAttribute("aria-current","page");else link.removeAttribute("aria-current")});
     const heading=target.querySelector("h1");document.title=(target.id==="home"?"Inwoo Lee — Business Analytics & Strategic Intelligence":heading.textContent+" | Inwoo Lee");
-    window.scrollTo(0,0);if(focus&&heading){heading.setAttribute("tabindex","-1");heading.focus({preventScroll:true})}
+    window.scrollTo({top:0,left:0,behavior:"instant"});if(focus&&heading){heading.setAttribute("tabindex","-1");heading.classList.add("route-heading");heading.focus({preventScroll:true});requestAnimationFrame(()=>window.scrollTo({top:0,left:0,behavior:"instant"}))}
     if(changed)startRouteMotion(target,focus);
   }
   window.addEventListener("hashchange",()=>renderRoute(true));renderRoute();
