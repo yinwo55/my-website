@@ -368,3 +368,24 @@ a.project-link .v5-thumb{cursor:pointer}
   #home .executive-hero h1{font-size:27px}
   .executive-proof .output-grid span{font-size:11px}
 }
+
+/* About: separate the AI narrative from Education and align the skills rhythm. */
+#about > .v5-record + .v5-record {
+  margin-top: clamp(30px, 3.5vw, 48px);
+  padding-top: clamp(16px, 1.8vw, 24px);
+  border-top: 1px solid var(--line);
+}
+#about > .v5-record + .v5-record h2 { margin-bottom: 14px; }
+#about > .v5-record + .v5-record > p {
+  max-width: 90ch;
+  margin: 0 0 14px;
+  line-height: 1.7;
+}
+#about > .v5-record + .v5-record > .link { display: inline-block; }
+#about > .skills { margin-top: clamp(24px, 2.6vw, 36px); padding-top: 22px; }
+@media (max-width: 650px) {
+  #about > .v5-record + .v5-record { margin-top: 28px; padding-top: 20px; }
+  #about > .v5-record + .v5-record h2 { font-size: 26px; margin-bottom: 10px; }
+  #about > .v5-record + .v5-record > p { margin-bottom: 12px; line-height: 1.65; }
+  #about > .skills { margin-top: 24px; padding-top: 20px; gap: 22px; }
+}
