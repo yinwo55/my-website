@@ -564,3 +564,8 @@ a.project-link .v5-thumb{cursor:pointer}
  .scan-sheet{gap:6px;padding:10px 7px}
 }
 @media(prefers-reduced-motion:reduce){.approach-tab,.approach-mark i,.project-link .concept-cover{transition:none!important}.project-link:hover .concept-cover{transform:none}}
+
+/* Stretch artwork to the full inner canvas rather than shrink-wrapping grid content. */
+.concept-cover > *{justify-self:stretch;min-width:0;width:100%}
+.concept-cover .request-graphic{width:100%;max-width:none;justify-self:stretch;padding-inline:clamp(4px,3cqw,20px)}
+.concept-cover .request-graphic>div{grid-template-columns:minmax(70px,25%) minmax(0,1fr)}
