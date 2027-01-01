@@ -2,7 +2,7 @@
   {
     "id": "delivery",
     "category": "business",
-    "title": "Operational Intelligence & Delivery Analytics Platform",
+    "title": "Order Tracking & Delivery Risk",
     "period": "2026 · SERVEONE America",
     "problem": "Fragmented order and delivery records made it difficult to detect risks and coordinate follow-up actions.",
     "outcome": "Developed a decision-support platform with automated data workflows, exception prioritization and action tracking.",
@@ -22,7 +22,7 @@
   {
     "id": "rfq",
     "category": "business",
-    "title": "Customer Request Analytics & Process Improvement",
+    "title": "Quotation Turnaround Analysis",
     "period": "2026 · SERVEONE America",
     "problem": "Growing quotation requests made it difficult to identify delays, prioritize outstanding work and measure how quickly customers were served.",
     "outcome": "Developed a reporting framework to track outstanding requests, response times and processing delays, helping identify where improvement was needed.",
@@ -41,7 +41,7 @@
   {
     "id": "service",
     "category": "business",
-    "title": "Data-Driven Business Performance & Stakeholder Engagement",
+    "title": "Customer Performance Reporting",
     "period": "2026 · SERVEONE America",
     "problem": "Customers needed clear evidence of progress on delayed quotation requests, long-standing orders and slow order processing.",
     "outcome": "Produced client-facing performance reports measuring outstanding requests, backlog clearance and order processing speed, translating findings into improvement priorities.",
@@ -52,15 +52,15 @@
     ],
     "framework": {
       "diagnose": "Customers needed credible evidence of progress on delayed requests and aged orders.",
-      "analyze": "Defined turnaround, aged-backlog and processing indicators; compared equivalent periods.",
-      "build": "Built comparative performance charts with explicit metric definitions and consistent time windows.",
+      "analyze": "Measured request turnaround, aged-backlog clearance and order-processing speed to identify bottlenecks.",
+      "build": "Built performance charts and reports to communicate operational progress and remaining bottlenecks.",
       "deliver": "Shared reports with customers and internal teams to communicate progress and prioritize follow-up."
     }
   },
   {
     "id": "matching",
     "category": "business",
-    "title": "Intelligent Document Processing & Month-End Reconciliation",
+    "title": "Automating Month-End Reconciliation",
     "period": "2026 · SERVEONE America",
     "problem": "Manually linking scanned delivery documents with transaction records created repetitive review and reconciliation work.",
     "outcome": "Developed an OCR-assisted reconciliation workflow that identifies candidate matches and flags uncertain results for review.",
@@ -79,7 +79,7 @@
   {
     "id": "townhall",
     "category": "business",
-    "title": "Operational Improvement Proposal & Town Hall Recognition",
+    "title": "Improving Team Operations",
     "period": "Dec 2026 · SERVEONE America",
     "problem": "Identified team-level operational bottlenecks and presented structural improvements at the company-wide Town Hall.",
     "outcome": "Placed third in the company-wide individual presentation competition.",
@@ -94,8 +94,8 @@
   },
   {
     "id": "eda",
-    "category": "research",
-    "title": "Empirical Modeling & Event Data",
+    "category": "quantitative",
+    "title": "Statistical Modeling of Global Terrorism",
     "period": "2026 · Quantitative research",
     "problem": "Applied statistical exploration and visualization to complex event data.",
     "outcome": "Produced an analysis report with statistical methods and visualizations.",
@@ -109,7 +109,7 @@
   },
   {
     "id": "iceberg",
-    "category": "research",
+    "category": "quantitative",
     "title": "Revealing the Iceberg",
     "period": "2025 · Doctoral research",
     "problem": "Analyzed social media content to understand the strategic goals, messaging patterns and target audiences of China's information operations.",
@@ -124,8 +124,8 @@
   },
   {
     "id": "technology",
-    "category": "research",
-    "title": "AI, Semiconductor & Technology Competition",
+    "category": "strategy",
+    "title": "U.S.–China Technology Competition",
     "period": "2025 & 2023 · Policy research",
     "problem": "Analyzed strategic implications of AI discourse and semiconductor competition.",
     "outcome": "Published policy analyses on emerging technology and strategic risk.",
@@ -139,7 +139,7 @@
   },
   {
     "id": "mofa",
-    "category": "research",
+    "category": "strategy",
     "title": "Korea–China Future Relations Action Plan",
     "period": "2022 · Sungkyun Institute for China Studies",
     "problem": "Translated bilateral policy recommendations into implementable strategic roadmaps.",
@@ -154,23 +154,23 @@
   },
   {
     "id": "corporate",
-    "category": "business",
-    "title": "Executive Business Insight Reports: China",
+    "category": "strategy",
+    "title": "China Policy & Market Briefings for Executives",
     "period": "2021–2022 · Sungkyun Institute for China Studies",
-    "problem": "Delivered C-level business intelligence on political, regulatory, economic and market developments in China to inform executive decision-making.",
-    "outcome": "Produced 24 business intelligence reports over 12 months for C-level executives, supporting corporate strategic planning.",
+    "problem": "Delivered C-level analysis of political, regulatory, economic and market developments in China to inform executive decision-making.",
+    "outcome": "Produced 24 executive reports over 12 months for C-level executives, supporting corporate strategic planning.",
     "demo": false,
     "framework": {
       "diagnose": "Executives needed timely insight into China’s changing market, policy and regulatory environment.",
       "analyze": "Synthesized Mandarin-language sources, expert commentary and business implications.",
       "build": "Developed recurring, business-focused briefings from Mandarin-language research and expert commentary.",
-      "deliver": "Delivered 24 intelligence reports over 12 months to C-level executives."
+      "deliver": "Delivered 24 executive reports over 12 months to C-level executives."
     }
   },
   {
     "id": "data",
-    "category": "research",
-    "title": "Data as a strategic resource",
+    "category": "strategy",
+    "title": "Data as a Strategic Resource",
     "period": "2021 · Sungkyun Institute for China Studies",
     "problem": "Analyzed the relationship between data governance and U.S.–China strategic competition.",
     "outcome": "Published peer-reviewed research in Korea & World Politics.",
@@ -184,11 +184,11 @@
   },
   {
     "id": "commissioned",
-    "category": "research",
-    "title": "Commissioned Research & Strategic Advisory",
+    "category": "strategy",
+    "title": "Government & Corporate Research Projects",
     "period": "2019–2023 · Research institutes",
-    "problem": "Produced decision-oriented analysis and managed research programs across corporate intelligence, government policy and international institutional partnerships.",
-    "outcome": "Delivered corporate intelligence, policy roadmaps, comparative data frameworks and cross-border research programs for public and private institutions.",
+    "problem": "Produced decision-oriented analysis and managed research programs across corporate research, government policy and international institutional partnerships.",
+    "outcome": "Delivered corporate research, policy roadmaps, comparative data frameworks and cross-border research programs for public and private institutions.",
     "demo": false,
     "archiveEntries": 30,
     "annualEntries": {

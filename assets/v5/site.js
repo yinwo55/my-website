@@ -40,7 +40,7 @@ if(typeof document!=="undefined"){
   const finePointer=window.matchMedia("(hover: hover) and (pointer: fine)");
   const revealSelector=[
     ".executive-expertise > article",".capability-grid > article",".executive-section .section-head",".executive-grid > article",
-    ".journey-grid > article",".output-grid > a","#work-grid > .project",
+    ".research-links > a",".journey-grid > article",".output-grid > a","#work-grid > .project",
     ".pub-group-head",".pub-record",".pub-related",".timeline-record",".skills > div",
     ".cv-links > a",".detail-body > article",".case-workstreams > article",".research-highlights > article"
   ].join(",");
@@ -143,7 +143,7 @@ if(typeof document!=="undefined"){
     const changed=motionRoute!==target;
     routes.forEach(r=>r.hidden=r!==target);const current=target.id.startsWith("case-")||target.id.startsWith("demo-")?"work":target.id;
     links.forEach(link=>{const active=link.hash==="#"+current;link.classList.toggle("active",active);if(active)link.setAttribute("aria-current","page");else link.removeAttribute("aria-current")});
-    const heading=target.querySelector("h1");document.title=(target.id==="home"?"Inwoo Lee — Business Analytics & Strategic Intelligence":heading.textContent+" | Inwoo Lee");
+    const heading=target.querySelector("h1");document.title=(target.id==="home"?"Inwoo Lee — Global Affairs & Strategic Intelligence":heading.textContent+" | Inwoo Lee");
     window.scrollTo({top:0,left:0,behavior:"instant"});if(focus&&heading){heading.setAttribute("tabindex","-1");heading.classList.add("route-heading");heading.focus({preventScroll:true});requestAnimationFrame(()=>window.scrollTo({top:0,left:0,behavior:"instant"}))}
     if(changed)startRouteMotion(target,focus);
   }
@@ -184,4 +184,29 @@ if(typeof document!=="undefined"){
       e.preventDefault();select(to,true);
     });
   }
+}
+
+
+// Publication topic filters keep the original publication types and full archive accessible.
+if(typeof document!=="undefined"){
+ const scope=document.getElementById("publications");
+ const topicButtons=[...scope.querySelectorAll(".pub-filter")];
+ const groups=[...scope.querySelectorAll(".pub-group")];
+ const count=document.getElementById("pub-filter-count");
+ function applyTopic(topic){
+  let total=0;
+  topicButtons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.topic===topic)));
+  groups.forEach(g=>{
+   let n=0;
+   g.querySelectorAll(".pub-record").forEach(record=>{
+    const visible=topic==="all"||(record.dataset.topics||"").split(" ").includes(topic);
+    record.hidden=!visible;if(visible)n++;
+   });
+   g.hidden=n===0;
+   const number=g.querySelector(".pub-group-head > span");if(number)number.textContent=n;
+   total+=n;
+  });
+  count.textContent=topic==="all" ? "14 records · 12 research works and 2 editorial roles" : total+" matching "+(total===1?"record":"records");
+ }
+ topicButtons.forEach(b=>b.addEventListener("click",()=>applyTopic(b.dataset.topic)));
 }
