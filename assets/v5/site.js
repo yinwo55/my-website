@@ -42,7 +42,7 @@ if(typeof document!=="undefined"){
   const finePointer=window.matchMedia("(hover: hover) and (pointer: fine)");
   const revealSelector=[
     ".executive-expertise > article",".capability-grid > article",".executive-section .section-head",".executive-grid > article",
-    ".research-links > a",".journey-grid > article",".output-grid > a","#work-grid .work-group .project",
+    ".insight-lead",".insight-support > article",".journey-grid > article",".output-grid > a","#work-grid .work-group .project",
     ".pub-group-head",".pub-record",".pub-related",".timeline-record",".skills > div",
     ".cv-links > a",".detail-body > article",".case-workstreams > article",".research-highlights > article"
   ].join(",");
