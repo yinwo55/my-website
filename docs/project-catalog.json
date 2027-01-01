@@ -185,7 +185,7 @@
   {
     "id": "commissioned",
     "category": "strategy",
-    "title": "Government & Corporate Research Projects",
+    "title": "Research Project Portfolio",
     "period": "2019–2023 · Research institutes",
     "problem": "Produced decision-oriented analysis and managed research programs across corporate research, government policy and international institutional partnerships.",
     "outcome": "Delivered corporate research, policy roadmaps, comparative data frameworks and cross-border research programs for public and private institutions.",
@@ -203,6 +203,7 @@
       "analyze": "Coordinated research, comparative data, evidence synthesis and expert consultation.",
       "build": "Helped develop briefings, policy roadmaps, comparative data frameworks and institutional programs.",
       "deliver": "Contributed to 30 documented archive entries from earlier research roles (2019–2023), excluding current SERVEONE America projects."
-    }
+    },
+    "recordType": "research-portfolio"
   }
 ]

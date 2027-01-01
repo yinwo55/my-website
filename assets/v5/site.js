@@ -15,7 +15,9 @@ if(typeof document!=="undefined"){
   let activeFilter="all";
   function refreshWork(){const query=$("work-search").value.trim().toLowerCase();let count=0;
     projects.forEach(project=>{const match=activeFilter==="all"||project.dataset.kind===activeFilter||(activeFilter==="demo"&&project.dataset.demo==="true");const caseId=project.querySelector("a.project-link")?.hash.slice(1);const caseText=caseId?$(caseId)?.textContent||"":"";const show=match&&(project.textContent+" "+(project.dataset.search||"")+" "+caseText).toLowerCase().includes(query);project.hidden=!show;if(show)count++});
-    $("work-count").textContent=count+" "+(count===1?"project":"projects");$("no-results").hidden=count!==0;
+    document.querySelectorAll("[data-work-group]").forEach(group=>{group.hidden=!Array.from(group.querySelectorAll(".project")).some(project=>!project.hidden)});
+    const portfolio=$("research-project-portfolio");if(portfolio){const portfolioText=portfolio.textContent+" "+($("case-commissioned")?.textContent||"");portfolio.hidden=!((activeFilter==="all"||activeFilter==="strategy")&&(!query||portfolioText.toLowerCase().includes(query)))}
+    $("work-count").textContent=count+" "+(count===1?"selected case study":"selected case studies");$("no-results").hidden=count!==0;
   }
   filters.forEach(button=>button.addEventListener("click",()=>{activeFilter=button.dataset.filter;filters.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));refreshWork()}));
   $("work-search").addEventListener("input",refreshWork);
@@ -40,7 +42,7 @@ if(typeof document!=="undefined"){
   const finePointer=window.matchMedia("(hover: hover) and (pointer: fine)");
   const revealSelector=[
     ".executive-expertise > article",".capability-grid > article",".executive-section .section-head",".executive-grid > article",
-    ".research-links > a",".journey-grid > article",".output-grid > a","#work-grid > .project",
+    ".research-links > a",".journey-grid > article",".output-grid > a","#work-grid .work-group .project",
     ".pub-group-head",".pub-record",".pub-related",".timeline-record",".skills > div",
     ".cv-links > a",".detail-body > article",".case-workstreams > article",".research-highlights > article"
   ].join(",");

@@ -649,3 +649,34 @@ a.project-link .v5-thumb{cursor:pointer}
  #home .executive-hero h1{font-size:clamp(24px,6.7vw,35px);max-width:none}
  .analysis-layout{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Research portfolio: a collection, not an individual project card. */
+#work .work-archive-entry{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid var(--line)}
+#work .work-archive-entry a{font-size:14px;font-weight:700}
+#work .work-collections{display:flex;flex-direction:column;gap:clamp(44px,6vw,76px)}
+#work .work-group{min-width:0}
+#work .work-group-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;margin:0 0 22px;padding-top:21px;border-top:1px solid var(--line)}
+#work .work-group-heading h2,#work .work-portfolio h2{font-family:var(--sans);font-weight:700;font-size:clamp(25px,3.2vw,38px);line-height:1.16;letter-spacing:-.035em}
+#work .work-group-heading p{font-size:14px;line-height:1.5;color:var(--muted);margin:9px 0 0}
+#work .work-group-heading .link{flex-shrink:0;font-size:14px}
+#work .work-portfolio{min-width:0;padding:clamp(22px,4.2vw,48px);background:#f0f4f3;border-top:3px solid var(--accent);border-bottom:1px solid var(--line)}
+#work .work-portfolio-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(144px,auto);gap:28px;align-items:center;padding-bottom:28px;border-bottom:1px solid var(--line)}
+#work .portfolio-period{font-size:13px;font-weight:700;color:var(--accent);margin-bottom:8px}
+#work .work-portfolio-heading h2+p{color:var(--muted);font-size:16px;line-height:1.6;margin-top:12px;max-width:650px}
+#work .portfolio-total{padding-left:clamp(18px,3vw,36px);border-left:1px solid #c9d5d6;display:flex;flex-direction:column;gap:4px}
+#work .portfolio-total strong{font-family:var(--sans);font-size:clamp(56px,7.2vw,88px);font-weight:700;line-height:.94;letter-spacing:-.065em;color:var(--accent);font-variant-numeric:tabular-nums}
+#work .portfolio-total span{font-size:14px;font-weight:700;line-height:1.45;color:var(--ink)}
+#work .work-portfolio-evidence{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5.4vw,66px);padding:26px 0 28px;border-bottom:1px solid var(--line)}
+#work .work-portfolio-evidence h3{font-size:17px;margin:0 0 15px;line-height:1.35}
+#work .portfolio-field-list,#work .portfolio-agencies ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+#work .portfolio-field-label{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:14px;line-height:1.4}
+#work .portfolio-field-label b{font-variant-numeric:tabular-nums;color:var(--accent)}
+#work .portfolio-field-track{margin-top:5px;height:6px;background:#dce5e5;border-radius:1px;overflow:hidden}
+#work .portfolio-field-track span{display:block;height:100%;width:var(--field-share);background:#52778a}
+#work .portfolio-agencies ul{gap:0}
+#work .portfolio-agencies li{font-size:14px;padding:8px 0;border-top:1px solid var(--line);line-height:1.45}
+#work .portfolio-footer{padding-top:24px;display:grid;gap:14px}
+#work .portfolio-footer>div{display:flex;gap:15px 24px;align-items:center;flex-wrap:wrap}
+#work .portfolio-footer>div a{font-size:14px}
+#work .portfolio-footer>p{color:var(--muted);font-size:12px;line-height:1.6}
+@media(max-width:700px){#work .work-archive-entry{align-items:flex-start;gap:9px}#work .work-collections{gap:42px}#work .work-group-heading{margin-bottom:16px}#work .work-portfolio{padding:22px 18px}#work .work-portfolio-heading,#work .work-portfolio-evidence{grid-template-columns:minmax(0,1fr);gap:22px}#work .portfolio-total{padding:16px 0 0;border-left:0;border-top:1px solid var(--line);flex-direction:row;align-items:center;gap:14px}#work .portfolio-total strong{font-size:62px}#work .portfolio-footer>div{align-items:stretch;flex-direction:column}#work .portfolio-footer .primary{text-align:center;white-space:normal;min-height:44px;display:grid;align-items:center}#work .portfolio-footer .link{min-height:44px;display:flex;align-items:center}}
